@@ -2,310 +2,216 @@
 title: "Minutes"
 ---
 
-Minutes of the 2026 meetings are below. Minutes of earlier meetings are archived by year.
+Minutes of the 2026 meetings are below, most recent first. Minutes of earlier meetings are [archived by year](#archive) at the bottom of this page.
 
 The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the fortnightly **PHUSE metadata WG catch-up** and the **PHUSE & FDA (R open-source ADRG feedback and guidance)** meeting.
 
-## Archive
-
--   [2024](minutes/2024.qmd): 04Sep2024 to 11Dec2024 (6 meetings)
--   [2025](minutes/2025.qmd): 08Jan2025 to 12Nov2025 (17 meetings)
-
-## 21Jan2026
+## 25Nov2026
 
 **Meeting:** PHUSE metadata WG catch-up
 
-**Attendees:** Lovemore Gakava, Joel Laxamana
+**Attendees:** Lovemore Gakava, Joel Laxamana, Jaime Yan
 
 #### **Summary**
 
-First meeting of the year. Reviewed Section 7 of the ADRG template and the draft completion guideline ahead of the February meeting with the FDA. Only brief notes were captured for this meeting.
+Reviewed Jaime's updates to the ADRG example (Section 7 and Appendix 1) and the environment reconstruction instructions, and agreed several conventions for completing the tables.
 
 #### **Key Discussion Points**
-
--   Reviewed the Section 7 content: software configurations, program submissions, and how routines, macros and functions are described in the guidelines
--   Discussed how dependencies and R analysis packages should be documented against FDA requirements
--   Discussed removing the version column and combining Sections 7.3 and 7.4
--   Reviewed the installation process; FDA agreement is needed on how much user-manual content is necessary
--   Agreed to standardise document formatting in preparation for the FDA meeting
--   Noted that the completion guidelines and the R package updates need separate approvals
--   Discussed re-engaging working group members who have not attended recently
-
-## 06Feb2026
-
-**Meeting:** PHUSE & FDA (R open-source ADRG feedback and guidance)
-
-**Attendees:** Lovemore Gakava, Joel Laxamana, Eric Nantz, Sam Parmar, Christine Rossin, Pradnya Bharambe, Hye Soo Cho, Youn Kyeong Chang
-
-#### **Summary**
-
-Reviewed the updated ADRG template, in particular Section 7.3, which now supports both open-source and proprietary packages, and how the completion guidelines should align with it. Agreed that instructions for recreating the R environment go in an appendix of the ADRG, and set a goal to have the documents ready for leadership review by the end of the month.
-
-#### **Key Discussion Points**
-
-**Template and completion guidelines:**
-
--   The completion guidelines need to align with the updated template
--   Open question whether the guidance for R submissions should be a standalone document or part of the existing completion guidelines; a balanced level of detail was preferred
--   Agreed to revisit the completion guidelines in a later meeting
-
-**Software configuration table:**
-
--   Agreed on the placement of the new software configuration table in the completion guidelines
--   Proposed removing WSL and Docker Desktop from the table, based on FDA feedback
--   Submission tables for SAS and R should be generic enough to accommodate future software
-
-**Proprietary versus open-source packages:**
-
--   The section should clearly distinguish proprietary from open-source packages; a column indicating which applies was proposed
--   Debated listing the R functions used in programs versus listing R packages only; functions are documented in package manuals, and packages should be listed without redundancy
--   Both the SAS and the R tables stay in Section 7.3; the section heading may change to make clear it covers both
-
-**Environment recreation:**
-
--   Consensus to include instructions for recreating the R environment in an appendix of the ADRG, and not in a separate document
-
-#### **Action Items**
-
--   Joel Laxamana to compile the completion guidelines for Section 7 and send them to Christine and Pradnya, for inclusion in the completion guidelines or as a standalone document
--   Joel Laxamana to ensure the instructions for recreating the environment for open-source submissions are included in the appendix of the ADRG
--   Lovemore Gakava to coordinate the team's review of the updated documents before they are sent to Christine
-
-## 04Mar2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Joel Laxamana
-
-#### **Summary**
-
-Progressed the ADRG completion guideline and the automated generation of Section 7 using Quarto, YAML metadata and AI-assisted code. The appendix on recreating the environment is the main outstanding deliverable.
-
-#### **Key Discussion Points**
-
-**Completion guideline and appendix:**
-
--   The draft completion guideline has been sent to Christine; no response yet
--   The appendix remains outstanding; Eric is the preferred owner because of his earlier pilot work
-
-**Implementation example and testing:**
-
--   Use the Pilot 3 setup as the example for packaging and installation guidance
--   Tidy and package the current functions so they can be installed and tested against Pilot 3 data
--   Both attendees to look for studies within their own companies to rerun ADRG generation, without sharing data
-
-**Quarto template and automation:**
-
--   Convert the ADRG template into a Quarto (QMD) master template, populated from a YAML configuration file and function outputs
--   Templates call deterministic functions, with AI assistance limited to controlled stages, to avoid hallucinated content
--   Automation effort to focus on Section 7; the other sections are the same for R and SAS
--   Lovemore demonstrated a proof of concept that assembles a study document with figures and a Word download
--   A QMD extracted from the Word template rendered to HTML and PDF; the Word output still has table-formatting and special-character issues
--   Aim to show progress by June
-
-#### **Action Items**
-
--   Lovemore Gakava to ask Eric for help completing the appendix
--   Joel Laxamana to use the Pilot 3 setup as the implementation example and regenerate it with the package functions
--   Lovemore Gakava and Joel Laxamana to each identify example studies in their companies for testing
--   Lovemore Gakava to share the extraction code and QMD with Joel, add the template elements to the codebase and notify the team
--   Joel Laxamana to see whether someone can be assigned to the QMD templating work
--   Lovemore Gakava to email Pradnya about the planned release timing
-
-## 06Mar2026
-
-**Meeting:** PHUSE & FDA (R open-source ADRG feedback and guidance)
-
-**Attendees:** Lovemore Gakava, Joel Laxamana, Christine Rossin, Pradnya Bharambe, Hye Soo Cho, Youn Kyeong Chang, Paul Schuette
-
-#### **Summary**
-
-Reviewed the ADRG completion guidelines, the proposed R tooling, and the format of Section 7. Agreed to replace the separate SAS and R tables with a single language-agnostic table for macros, functions and packages, and to provide a full R example alongside the completion guidelines.
-
-#### **Key Discussion Points**
-
-**R tooling:**
-
--   Clarified that the tooling is an R package to help populate ADRG sections semi-automatically from submission metadata; it is not a Shiny application for submissions
-
-**Completion guidelines and example:**
-
--   The completion guidelines explain how to complete Section 7; they are not the ADRG example itself
--   Requested that the completion guidelines and a full R example be supplied as two separate documents for review
--   Software and version information should be presented in tables and not in paragraphs
-
-**Single language-agnostic table (Section 7.3):**
-
--   Combine the SAS and R tables into one table
--   Default columns: macro/function/package name, description, dependencies, and proprietary versus open-source status
--   Version is optional: the template stays generic, and the R completion guidelines ask for package version where applicable
--   The template header stays fixed and is not altered by sponsors; wording such as "macro/package details" was agreed so that function-level listing is not forced
--   Reviewers value being able to trace functions to their packages, since the same function name can exist in more than one package; package-level listing was considered sufficient for R because functions are documented in the package manuals
-
-**Appendix proposal:**
-
--   Proposal to move Sections 7.4 and 7.5 to an appendix, and to allow Section 7.3 content in an appendix or separate document
--   Concern that this increases variability for reviewers; clear guidance and examples are needed as guardrails
--   The Section 7 information remains required wherever it is placed
--   Plan to provide two example ADRGs: one with Section 7 completed, one using an appendix
-
-#### **Action Items**
-
--   Joel Laxamana to create a full R example and send it, with the completion guidelines, as one package for review
--   Lovemore Gakava to locate and share the stable draft that incorporated earlier feedback
--   Christine to present the single-table proposal and the placement of the version column to the wider review group
--   Christine to raise the appendix proposal with her team and report back
--   Pradnya Bharambe to update the Section 7.3 name and table header as agreed, and share the outcome of the wider review meeting
--   The team to prepare two ADRG example documents, one completing Section 7 and one using an appendix
--   Monthly meetings to continue, with an ad hoc meeting once the updates are ready
-
-## 18Mar2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Joel Laxamana
-
-#### **Summary**
-
-Followed up on the 6 March meeting with the FDA: agreed the column names for Section 7.3 and the changes needed in the completion guide and the example ADRG.
-
-#### **Key Discussion Points**
-
--   Harmonise column names so that R and SAS use the same terminology: macro/function/package name, package version, description and dependencies
--   One language-agnostic table combining SAS and open-source entries, with a proprietary/open-source flag
--   Dependencies are optional for open-source entries
--   Package version is requested for open-source entries through the open-source completion guide, not through the template
--   The completion guide and the example ADRG must be updated to the new columns
--   Reproducibility instructions go in an appendix and not in a separate document
--   Open question: whether Section 7.3 should move to the appendix, and what guardrails would then be needed
-
-#### **Action Items**
-
--   Lovemore Gakava to ask Pradnya for the live-edited copy of the template from the 6 March meeting
--   Lovemore Gakava to update the column names in the completion guide
--   Joel Laxamana to update the ADRG example and create the full example, with the new columns and the reproducibility instructions in the appendix
--   Lovemore Gakava to draft, and Joel Laxamana to review and send, a follow-up email to Pradnya and Christine to confirm the Section 7.3 table format and the appendix decision
--   Pradnya to provide the updated ADRG template reflecting the agreed changes
-
-## 01Apr2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Sam Parmar
-
-#### **Summary**
-
-Reviewed progress on the ADRG template and the R completion guideline, and coordination with the FDA through the R Consortium Submissions Working Group.
-
-#### **Key Discussion Points**
-
-**Pilot 5:**
-
--   The pilot team is wrapping up Pilot 5 and will meet the FDA at the Submissions Working Group meeting on Friday for feedback or next steps
-
-**Template walkthrough:**
-
--   The revised template is tool-agnostic: Section 7 asks for programs and configuration in tables without naming R or SAS
--   The former Sections 7.3 and 7.4 become one appendix table, "Macros, Functions or Packages Submitted", with standardised columns including version (if applicable), dependencies and proprietary/open-source status
--   Environment recreation details also go in the appendix
-
-**R completion guideline:**
-
--   Lovemore reworked Joel's draft to match the new template: step-by-step instructions, completed examples for analysis dataset and output programs, an explanation of the appendix columns, and a checklist
-
-**Quarto versus Word:**
-
--   Quarto output does not align easily with Word templates (fonts, styles, placement of tables)
--   Agreed to iterate pragmatically: a toolkit that generates components for the Word ADRG is already a large step forward, and perfect one-to-one automation is not the initial goal
--   Open question whether regulators accept formats other than Word, such as HTML; earlier pilot submissions were accepted as HTML and PDF
-
-#### **Action Items**
-
--   Sam Parmar to present Pilot 5 to the FDA at the Submissions Working Group meeting
--   Lovemore Gakava to share the edited R completion guideline with Joel, then with the wider team including Sam
--   Lovemore Gakava to ask the FDA whether artifact formats other than Word are acceptable
-
-## 15Apr2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Joel Laxamana, Sam Parmar, Kanika Malhan (new member)
-
-#### **Summary**
-
-Introduced new and returning members and recapped the working group's role: the PHUSE metadata working group authors the open-source guidance for Section 7, and the ADRG working group publishes the final, tool-agnostic template.
-
-#### **Key Discussion Points**
-
-**Background and roles:**
-
--   The initiative grew out of the R Consortium submission pilots, which exposed inconsistencies and motivated a shared industry standard
--   Current contributors include Joel, Lovemore, Sam, Eric and FDA colleagues
-
-**Section 7 and the appendix:**
-
--   Section 7 needs completion guidance for both SAS and R
--   The former Section 7.3 (macros, functions, packages) has moved to an optional appendix
--   Standardised column names must be used exactly as specified for both R and SAS
--   Instructions for recreating the R environment go in the appendix
-
-**Automation:**
-
--   Joel described the work to automate ADRG generation with Quarto and an R package that extracts metadata and package lists to populate the ADRG tables
--   The project site was built on an earlier template and needs revisiting for the new sections
-
-**Deliverables:**
-
--   Produce a full R example aligned to the updated template, adapted from a pilot study, targeting Q2 to Q3
--   Finalise the updated completion guideline, with comments consolidated before the 1 May meeting with the ADRG working group
-
-#### **Action Items**
-
--   Lovemore Gakava to email the template, the completion guideline, meeting links and a summary to the group, including Kanika
--   Kanika and Sam Parmar to review the draft R completion guideline and send comments
--   All to review the updated completion guideline before 1 May
--   Lovemore Gakava to update the meeting minutes and fix broken links on the project site
-
-## 27May2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Joel Laxamana
-
-#### **Summary**
-
-Reviewed the updated ADRG template against the example being built on Pilot 3 data, and agreed to keep the scope to Section 7 and the appendix.
-
-#### **Key Discussion Points**
-
-**Template status:**
-
--   No reply yet from Pradnya or the FDA contacts on whether the supplied template is final; a catch-up at the 5 June meeting was proposed
 
 **ADRG example:**
 
--   Joel created a new branch to update the ADRG example with Pilot 3 data, moving Sections 7.4 and 7.5 into the appendix as placeholders for the R package tables and installation instructions
--   HTML rendering works; PDF rendering fails because of missing images
--   A QMD vignette and functions to populate the tables are planned
+-   Jaime updated Section 7 and Appendix 1 in the QMD file and asked for review of the ADRG example repository
+-   Sections 2 and 3 stay unchanged until the estimands updates are received from the PHUSE ADRG group
+-   The Section 7 tables were entered manually; a small script could populate the system metadata at render time in future
 
-**Alignment with the public review template:**
+**Decisions:**
 
--   The public review template (updated 9 January 2026) adds estimands/estimators and core variables sections, which must align with the SAP
--   Lovemore to draft the estimands section for Pilot 3, mapped to the estimand framework
--   Decided not to add new ADaM domains, such as an intercurrent events dataset, or to expand the SAP for the pilot
--   Question raised whether analysis categories such as immunogenicity are a controlled list or extensible by therapeutic area
+-   Section 7 reports the operating system and platform the sponsor actually used; the environment recreation instructions target the FDA's Windows-based review environment
+-   List only primary packages, such as admiral and dplyr, and not their sub-dependencies
+-   In the Section 7.2 output table, keep the output number only and remove the file name in parentheses
+-   Classify sponsor-developed packages as proprietary and all others as open source, without licence details in parentheses
+-   The Pilot 3 utilities package is marked proprietary, although public, to show how a sponsor would submit an internal package
 
-**Document issues:**
+**Environment reconstruction:**
 
--   Section numbering and the table of contents around Section 5 are inconsistent between Word and LibreOffice; to be investigated
+-   The instructions must be written as if a sponsor were submitting from scratch, covering every installation step from operating system and R version to the package snapshot
+-   renv remains the common choice for environment management; other tools may be explored later
 
 #### **Action Items**
 
--   Joel Laxamana to continue updating the ADRG example on the new branch
--   Lovemore Gakava to create the estimands section for the Pilot 3 data
--   Lovemore Gakava to compare the new template with the existing functions and open an issue for the rework needed
--   Joel Laxamana to add Kanika as a reviewer on the pull request
--   Joel Laxamana to add the example ADRG from Pradnya once it is provided
+-   Joel Laxamana to review the ADRG example updates before the end of the year
+-   Jaime Yan to remove the file names from Section 7.2, update the proprietary/open-source labels, and check how the programs handle input datasets such as ADSL
+-   Lovemore Gakava to share earlier documentation on environment reconstruction for comparison
+-   Lovemore Gakava to document the environment management options, with their advantages and disadvantages, as a repository issue
+-   All to test the environment reconstruction instructions as written and send feedback to Jaime
+
+## 04Nov2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Jaime Yan
+
+#### **Summary**
+
+Introduced Jaime Yan to the working group and reviewed the template guidance, the outstanding deliverables and the repository workflow. Jaime agreed to prepare the complete R submission example.
+
+#### **Key Discussion Points**
+
+**Template and completion guidance:**
+
+-   The template keeps the same column names across programming languages; the content reflects the software used
+-   Section 7 guidance is tool-agnostic and covers the software environment, primary packages, and proprietary versus open-source components
+-   Primary packages are listed; their dependencies are not
+-   The PHUSE ADRG group owns the template, and the final version may differ from the draft reviewed
+
+**Outstanding deliverables:**
+
+-   A detailed guide for recreating the R environment; whether it sits in the appendix or in a supporting document was still under consideration
+-   A complete R submission example, focused on Section 7 and the appendix
+
+**Repository workflow:**
+
+-   Feature branches are created from `dev`, reviewed, and promoted to `main` when stable
+-   The longer-term goal is to automate ADRG content with functions and a Quarto template
+
+**Other:**
+
+-   A paper is possible once the contributing materials are publicly available
+
+#### **Action Items**
+
+-   Jaime Yan to prepare a complete R submission example focused on Section 7 and the appendix
+-   Lovemore Gakava to send Jaime the template, the completion guidance, the SAS completion guidance, the older ADRG templates and the details of the existing branch
+-   Lovemore Gakava to forward Jaime the R Consortium meeting invitation
+-   Lovemore Gakava to update the working group site, including the minutes
+
+## 14Oct2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana, Archana Gundamraju
+
+#### **Summary**
+
+Introduced Archana to the project and walked through the proposed ADRG template, the Pilot 3 example and the outstanding deliverables.
+
+#### **Key Discussion Points**
+
+**Background:**
+
+-   The project updates the ADRG guidance so that reviewers can review R-based submissions, building on the R Consortium FDA submission pilots
+-   The PHUSE ADRG group owns the template; this team contributes an R-based example and tools to generate sections programmatically
+-   FDA guidance permits `.R` program files to be submitted directly, within the eCTD Module 5 structure
+
+**Deliverables:**
+
+-   Two items are outstanding: the ADRG example and the instructions for recreating the R environment
+-   The example adapts the Pilot 3 ADRG to the proposed template and is developed on GitHub as a QMD
+-   No delivery date has been set by the standards group; the example is valuable but not a prerequisite
+-   Both items come before meetings with the FDA counterparts resume; a white paper follows
+
+**Template walkthrough:**
+
+-   The proposed template adds estimands and estimators content and analysis dataset descriptions, and standardises the program tables across languages
+-   Macros, functions, packages and dependencies are documented, with emphasis on primary dependencies
+-   Environment recreation instructions go in an appendix or in separate, clearly referenced documentation
+
+**Housekeeping:**
+
+-   Meeting minutes are behind and need updating on the site
+-   The Wednesday meeting moves two hours earlier
+
+#### **Action Items**
+
+-   Lovemore Gakava to send Archana the template, the completion guide and details of the outstanding deliverables
+-   Archana to clone and render the QMD from GitHub, then update it to align the Pilot 3 example with the proposed template
+-   Joel Laxamana to check Archana's access to the project document and repository
+-   Lovemore Gakava to update the meeting minutes
+
+## 16Sep2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana
+
+#### **Summary**
+
+Reviewed the outstanding deliverables: the ADRG example and the instructions for recreating the R environment. Confirmed the June template as the version to work from.
+
+#### **Key Discussion Points**
+
+**Deliverables:**
+
+-   The two unfinished items are the ADRG example and the recreation of the R environment
+-   The environment recreation content stays in the appendix of the main document
+-   Additional functionality for the GitHub site is a longer-term effort
+
+**Template:**
+
+-   The June template is the latest version; final input from Christine and Pradnya is still awaited
+-   The draft needs a clean version: tracked changes accepted, markup removed and pagination corrected
+-   Reviewed older ADRG examples and the LDCP v2.0 public review materials for alignment
+
+**Contributors:**
+
+-   Follow up with Kanika on her availability
+-   Involve new member Archana in either the example or the environment recreation task
+
+**Reporting and white paper:**
+
+-   DVOST leadership has received the current update and expects firm timelines and visibility of blockers
+-   The team supports Christine's group as it integrates the contributions into its documentation
+-   A white paper remains a deliverable; its framing depends on how the material is integrated
+
+#### **Action Items**
+
+-   Lovemore Gakava to follow up with Kanika and to forward the meeting invitation to Archana
+-   Archana to clone the repository, check that the ADRG example renders, and continue updating it
+-   Joel Laxamana to ask Pradnya for the latest template and a clean draft
+-   Lovemore Gakava to provide DVOST leadership with timelines and blocker updates
+
+## 24Jun2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana
+
+#### **Summary**
+
+Reviewed the status of the deliverables. The completion guideline has been accepted and is likely to be incorporated into the community completion guideline; the ADRG example is in progress; reproducibility and environment recreation remain the main open issues.
+
+#### **Key Discussion Points**
+
+**Status:**
+
+-   ADRG example: the appendix table is in place; other sections still need updating, and the template is still being finalised by the ADRG working group
+-   Completion guideline: accepted, and likely to be incorporated into the community completion guideline alongside the SAS guidance, not published as a standalone document
+-   A status update was sent to the new PHUSE contacts
+-   A white paper has been promised; it cannot be published until the group's contributions are incorporated
+
+**Reproducibility and environment recreation:**
+
+-   Concerns were raised earlier about sponsor-submitted packages that could not be reproduced by reviewers
+-   Clear versioning and explicit installation and execution steps are needed for proprietary R packages
+-   A clean-environment or emulator approach, as used in Pilot 4 testing, is a practical way to check reproducibility on a Windows-based review environment
+-   Coding standards are primarily a sponsor responsibility; a reminder to confirm the environment can be recreated before submitting could be added as a guardrail
+-   To be raised with the R Consortium
+
+**Readable versus executable submissions:**
+
+-   Many sponsors package internal functions and rely on help pages and READMEs for transparency, which has been acceptable
+-   The conservative approach is to provide full installation and run instructions, so that reviewers of any experience level can reproduce the results
+-   Operating system and version details should be reported, to explain small differences in results between platforms
+
+**Next steps:**
+
+-   Coordinate with Ning's AI work once the template and example are finished
+
+#### **Action Items**
+
+-   Lovemore Gakava to raise the reproducibility and environment recreation concern with the R Consortium
+-   Joel Laxamana to ask Eric about the Pilot 4 clean-environment testing approach
+-   Lovemore Gakava to email Eric the question on validation documentation, so it can be added to the R Consortium agenda
 
 ## 05Jun2026
 
@@ -354,7 +260,7 @@ Reviewed the updates to the ADRG template and the R completion guideline, and di
 -   Pradnya to follow up after discussing the completion guideline with Christine
 -   Hye Soo Cho to schedule a meeting with the R Consortium reviewers and provide an update
 
-## 24Jun2026
+## 27May2026
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -362,201 +268,295 @@ Reviewed the updates to the ADRG template and the R completion guideline, and di
 
 #### **Summary**
 
-Reviewed the status of the deliverables. The completion guideline has been accepted and is likely to be incorporated into the community completion guideline; the ADRG example is in progress; reproducibility and environment recreation remain the main open issues.
+Reviewed the updated ADRG template against the example being built on Pilot 3 data, and agreed to keep the scope to Section 7 and the appendix.
 
 #### **Key Discussion Points**
 
-**Status:**
+**Template status:**
 
--   ADRG example: the appendix table is in place; other sections still need updating, and the template is still being finalised by the ADRG working group
--   Completion guideline: accepted, and likely to be incorporated into the community completion guideline alongside the SAS guidance, not published as a standalone document
--   A status update was sent to the new PHUSE contacts
--   A white paper has been promised; it cannot be published until the group's contributions are incorporated
-
-**Reproducibility and environment recreation:**
-
--   Concerns were raised earlier about sponsor-submitted packages that could not be reproduced by reviewers
--   Clear versioning and explicit installation and execution steps are needed for proprietary R packages
--   A clean-environment or emulator approach, as used in Pilot 4 testing, is a practical way to check reproducibility on a Windows-based review environment
--   Coding standards are primarily a sponsor responsibility; a reminder to confirm the environment can be recreated before submitting could be added as a guardrail
--   To be raised with the R Consortium
-
-**Readable versus executable submissions:**
-
--   Many sponsors package internal functions and rely on help pages and READMEs for transparency, which has been acceptable
--   The conservative approach is to provide full installation and run instructions, so that reviewers of any experience level can reproduce the results
--   Operating system and version details should be reported, to explain small differences in results between platforms
-
-**Next steps:**
-
--   Coordinate with Ning's AI work once the template and example are finished
-
-#### **Action Items**
-
--   Lovemore Gakava to raise the reproducibility and environment recreation concern with the R Consortium
--   Joel Laxamana to ask Eric about the Pilot 4 clean-environment testing approach
--   Lovemore Gakava to email Eric the question on validation documentation, so it can be added to the R Consortium agenda
-
-## 16Sep2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Joel Laxamana
-
-#### **Summary**
-
-Reviewed the outstanding deliverables: the ADRG example and the instructions for recreating the R environment. Confirmed the June template as the version to work from.
-
-#### **Key Discussion Points**
-
-**Deliverables:**
-
--   The two unfinished items are the ADRG example and the recreation of the R environment
--   The environment recreation content stays in the appendix of the main document
--   Additional functionality for the GitHub site is a longer-term effort
-
-**Template:**
-
--   The June template is the latest version; final input from Christine and Pradnya is still awaited
--   The draft needs a clean version: tracked changes accepted, markup removed and pagination corrected
--   Reviewed older ADRG examples and the LDCP v2.0 public review materials for alignment
-
-**Contributors:**
-
--   Follow up with Kanika on her availability
--   Involve new member Archana in either the example or the environment recreation task
-
-**Reporting and white paper:**
-
--   DVOST leadership has received the current update and expects firm timelines and visibility of blockers
--   The team supports Christine's group as it integrates the contributions into its documentation
--   A white paper remains a deliverable; its framing depends on how the material is integrated
-
-#### **Action Items**
-
--   Lovemore Gakava to follow up with Kanika and to forward the meeting invitation to Archana
--   Archana to clone the repository, check that the ADRG example renders, and continue updating it
--   Joel Laxamana to ask Pradnya for the latest template and a clean draft
--   Lovemore Gakava to provide DVOST leadership with timelines and blocker updates
-
-## 14Oct2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Joel Laxamana, Archana Gundamraju
-
-#### **Summary**
-
-Introduced Archana to the project and walked through the proposed ADRG template, the Pilot 3 example and the outstanding deliverables.
-
-#### **Key Discussion Points**
-
-**Background:**
-
--   The project updates the ADRG guidance so that reviewers can review R-based submissions, building on the R Consortium FDA submission pilots
--   The PHUSE ADRG group owns the template; this team contributes an R-based example and tools to generate sections programmatically
--   FDA guidance permits `.R` program files to be submitted directly, within the eCTD Module 5 structure
-
-**Deliverables:**
-
--   Two items are outstanding: the ADRG example and the instructions for recreating the R environment
--   The example adapts the Pilot 3 ADRG to the proposed template and is developed on GitHub as a QMD
--   No delivery date has been set by the standards group; the example is valuable but not a prerequisite
--   Both items come before meetings with the FDA counterparts resume; a white paper follows
-
-**Template walkthrough:**
-
--   The proposed template adds estimands and estimators content and analysis dataset descriptions, and standardises the program tables across languages
--   Macros, functions, packages and dependencies are documented, with emphasis on primary dependencies
--   Environment recreation instructions go in an appendix or in separate, clearly referenced documentation
-
-**Housekeeping:**
-
--   Meeting minutes are behind and need updating on the site
--   The Wednesday meeting moves two hours earlier
-
-#### **Action Items**
-
--   Lovemore Gakava to send Archana the template, the completion guide and details of the outstanding deliverables
--   Archana to clone and render the QMD from GitHub, then update it to align the Pilot 3 example with the proposed template
--   Joel Laxamana to check Archana's access to the project document and repository
--   Lovemore Gakava to update the meeting minutes
-
-## 04Nov2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Jaime Yan
-
-#### **Summary**
-
-Introduced Jaime Yan to the working group and reviewed the template guidance, the outstanding deliverables and the repository workflow. Jaime agreed to prepare the complete R submission example.
-
-#### **Key Discussion Points**
-
-**Template and completion guidance:**
-
--   The template keeps the same column names across programming languages; the content reflects the software used
--   Section 7 guidance is tool-agnostic and covers the software environment, primary packages, and proprietary versus open-source components
--   Primary packages are listed; their dependencies are not
--   The PHUSE ADRG group owns the template, and the final version may differ from the draft reviewed
-
-**Outstanding deliverables:**
-
--   A detailed guide for recreating the R environment; whether it sits in the appendix or in a supporting document was still under consideration
--   A complete R submission example, focused on Section 7 and the appendix
-
-**Repository workflow:**
-
--   Feature branches are created from `dev`, reviewed, and promoted to `main` when stable
--   The longer-term goal is to automate ADRG content with functions and a Quarto template
-
-**Other:**
-
--   A paper is possible once the contributing materials are publicly available
-
-#### **Action Items**
-
--   Jaime Yan to prepare a complete R submission example focused on Section 7 and the appendix
--   Lovemore Gakava to send Jaime the template, the completion guidance, the SAS completion guidance, the older ADRG templates and the details of the existing branch
--   Lovemore Gakava to forward Jaime the R Consortium meeting invitation
--   Lovemore Gakava to update the working group site, including the minutes
-
-## 25Nov2026
-
-**Meeting:** PHUSE metadata WG catch-up
-
-**Attendees:** Lovemore Gakava, Joel Laxamana, Jaime Yan
-
-#### **Summary**
-
-Reviewed Jaime's updates to the ADRG example (Section 7 and Appendix 1) and the environment reconstruction instructions, and agreed several conventions for completing the tables.
-
-#### **Key Discussion Points**
+-   No reply yet from Pradnya or the FDA contacts on whether the supplied template is final; a catch-up at the 5 June meeting was proposed
 
 **ADRG example:**
 
--   Jaime updated Section 7 and Appendix 1 in the QMD file and asked for review of the ADRG example repository
--   Sections 2 and 3 stay unchanged until the estimands updates are received from the PHUSE ADRG group
--   The Section 7 tables were entered manually; a small script could populate the system metadata at render time in future
+-   Joel created a new branch to update the ADRG example with Pilot 3 data, moving Sections 7.4 and 7.5 into the appendix as placeholders for the R package tables and installation instructions
+-   HTML rendering works; PDF rendering fails because of missing images
+-   A QMD vignette and functions to populate the tables are planned
 
-**Decisions:**
+**Alignment with the public review template:**
 
--   Section 7 reports the operating system and platform the sponsor actually used; the environment recreation instructions target the FDA's Windows-based review environment
--   List only primary packages, such as admiral and dplyr, and not their sub-dependencies
--   In the Section 7.2 output table, keep the output number only and remove the file name in parentheses
--   Classify sponsor-developed packages as proprietary and all others as open source, without licence details in parentheses
--   The Pilot 3 utilities package is marked proprietary, although public, to show how a sponsor would submit an internal package
+-   The public review template (updated 9 January 2026) adds estimands/estimators and core variables sections, which must align with the SAP
+-   Lovemore to draft the estimands section for Pilot 3, mapped to the estimand framework
+-   Decided not to add new ADaM domains, such as an intercurrent events dataset, or to expand the SAP for the pilot
+-   Question raised whether analysis categories such as immunogenicity are a controlled list or extensible by therapeutic area
 
-**Environment reconstruction:**
+**Document issues:**
 
--   The instructions must be written as if a sponsor were submitting from scratch, covering every installation step from operating system and R version to the package snapshot
--   renv remains the common choice for environment management; other tools may be explored later
+-   Section numbering and the table of contents around Section 5 are inconsistent between Word and LibreOffice; to be investigated
 
 #### **Action Items**
 
--   Joel Laxamana to review the ADRG example updates before the end of the year
--   Jaime Yan to remove the file names from Section 7.2, update the proprietary/open-source labels, and check how the programs handle input datasets such as ADSL
--   Lovemore Gakava to share earlier documentation on environment reconstruction for comparison
--   Lovemore Gakava to document the environment management options, with their advantages and disadvantages, as a repository issue
--   All to test the environment reconstruction instructions as written and send feedback to Jaime
+-   Joel Laxamana to continue updating the ADRG example on the new branch
+-   Lovemore Gakava to create the estimands section for the Pilot 3 data
+-   Lovemore Gakava to compare the new template with the existing functions and open an issue for the rework needed
+-   Joel Laxamana to add Kanika as a reviewer on the pull request
+-   Joel Laxamana to add the example ADRG from Pradnya once it is provided
+
+## 15Apr2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana, Sam Parmar, Kanika Malhan (new member)
+
+#### **Summary**
+
+Introduced new and returning members and recapped the working group's role: the PHUSE metadata working group authors the open-source guidance for Section 7, and the ADRG working group publishes the final, tool-agnostic template.
+
+#### **Key Discussion Points**
+
+**Background and roles:**
+
+-   The initiative grew out of the R Consortium submission pilots, which exposed inconsistencies and motivated a shared industry standard
+-   Current contributors include Joel, Lovemore, Sam, Eric and FDA colleagues
+
+**Section 7 and the appendix:**
+
+-   Section 7 needs completion guidance for both SAS and R
+-   The former Section 7.3 (macros, functions, packages) has moved to an optional appendix
+-   Standardised column names must be used exactly as specified for both R and SAS
+-   Instructions for recreating the R environment go in the appendix
+
+**Automation:**
+
+-   Joel described the work to automate ADRG generation with Quarto and an R package that extracts metadata and package lists to populate the ADRG tables
+-   The project site was built on an earlier template and needs revisiting for the new sections
+
+**Deliverables:**
+
+-   Produce a full R example aligned to the updated template, adapted from a pilot study, targeting Q2 to Q3
+-   Finalise the updated completion guideline, with comments consolidated before the 1 May meeting with the ADRG working group
+
+#### **Action Items**
+
+-   Lovemore Gakava to email the template, the completion guideline, meeting links and a summary to the group, including Kanika
+-   Kanika and Sam Parmar to review the draft R completion guideline and send comments
+-   All to review the updated completion guideline before 1 May
+-   Lovemore Gakava to update the meeting minutes and fix broken links on the project site
+
+## 01Apr2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Sam Parmar
+
+#### **Summary**
+
+Reviewed progress on the ADRG template and the R completion guideline, and coordination with the FDA through the R Consortium Submissions Working Group.
+
+#### **Key Discussion Points**
+
+**Pilot 5:**
+
+-   The pilot team is wrapping up Pilot 5 and will meet the FDA at the Submissions Working Group meeting on Friday for feedback or next steps
+
+**Template walkthrough:**
+
+-   The revised template is tool-agnostic: Section 7 asks for programs and configuration in tables without naming R or SAS
+-   The former Sections 7.3 and 7.4 become one appendix table, "Macros, Functions or Packages Submitted", with standardised columns including version (if applicable), dependencies and proprietary/open-source status
+-   Environment recreation details also go in the appendix
+
+**R completion guideline:**
+
+-   Lovemore reworked Joel's draft to match the new template: step-by-step instructions, completed examples for analysis dataset and output programs, an explanation of the appendix columns, and a checklist
+
+**Quarto versus Word:**
+
+-   Quarto output does not align easily with Word templates (fonts, styles, placement of tables)
+-   Agreed to iterate pragmatically: a toolkit that generates components for the Word ADRG is already a large step forward, and perfect one-to-one automation is not the initial goal
+-   Open question whether regulators accept formats other than Word, such as HTML; earlier pilot submissions were accepted as HTML and PDF
+
+#### **Action Items**
+
+-   Sam Parmar to present Pilot 5 to the FDA at the Submissions Working Group meeting
+-   Lovemore Gakava to share the edited R completion guideline with Joel, then with the wider team including Sam
+-   Lovemore Gakava to ask the FDA whether artifact formats other than Word are acceptable
+
+## 18Mar2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana
+
+#### **Summary**
+
+Followed up on the 6 March meeting with the FDA: agreed the column names for Section 7.3 and the changes needed in the completion guide and the example ADRG.
+
+#### **Key Discussion Points**
+
+-   Harmonise column names so that R and SAS use the same terminology: macro/function/package name, package version, description and dependencies
+-   One language-agnostic table combining SAS and open-source entries, with a proprietary/open-source flag
+-   Dependencies are optional for open-source entries
+-   Package version is requested for open-source entries through the open-source completion guide, not through the template
+-   The completion guide and the example ADRG must be updated to the new columns
+-   Reproducibility instructions go in an appendix and not in a separate document
+-   Open question: whether Section 7.3 should move to the appendix, and what guardrails would then be needed
+
+#### **Action Items**
+
+-   Lovemore Gakava to ask Pradnya for the live-edited copy of the template from the 6 March meeting
+-   Lovemore Gakava to update the column names in the completion guide
+-   Joel Laxamana to update the ADRG example and create the full example, with the new columns and the reproducibility instructions in the appendix
+-   Lovemore Gakava to draft, and Joel Laxamana to review and send, a follow-up email to Pradnya and Christine to confirm the Section 7.3 table format and the appendix decision
+-   Pradnya to provide the updated ADRG template reflecting the agreed changes
+
+## 06Mar2026
+
+**Meeting:** PHUSE & FDA (R open-source ADRG feedback and guidance)
+
+**Attendees:** Lovemore Gakava, Joel Laxamana, Christine Rossin, Pradnya Bharambe, Hye Soo Cho, Youn Kyeong Chang, Paul Schuette
+
+#### **Summary**
+
+Reviewed the ADRG completion guidelines, the proposed R tooling, and the format of Section 7. Agreed to replace the separate SAS and R tables with a single language-agnostic table for macros, functions and packages, and to provide a full R example alongside the completion guidelines.
+
+#### **Key Discussion Points**
+
+**R tooling:**
+
+-   Clarified that the tooling is an R package to help populate ADRG sections semi-automatically from submission metadata; it is not a Shiny application for submissions
+
+**Completion guidelines and example:**
+
+-   The completion guidelines explain how to complete Section 7; they are not the ADRG example itself
+-   Requested that the completion guidelines and a full R example be supplied as two separate documents for review
+-   Software and version information should be presented in tables and not in paragraphs
+
+**Single language-agnostic table (Section 7.3):**
+
+-   Combine the SAS and R tables into one table
+-   Default columns: macro/function/package name, description, dependencies, and proprietary versus open-source status
+-   Version is optional: the template stays generic, and the R completion guidelines ask for package version where applicable
+-   The template header stays fixed and is not altered by sponsors; wording such as "macro/package details" was agreed so that function-level listing is not forced
+-   Reviewers value being able to trace functions to their packages, since the same function name can exist in more than one package; package-level listing was considered sufficient for R because functions are documented in the package manuals
+
+**Appendix proposal:**
+
+-   Proposal to move Sections 7.4 and 7.5 to an appendix, and to allow Section 7.3 content in an appendix or separate document
+-   Concern that this increases variability for reviewers; clear guidance and examples are needed as guardrails
+-   The Section 7 information remains required wherever it is placed
+-   Plan to provide two example ADRGs: one with Section 7 completed, one using an appendix
+
+#### **Action Items**
+
+-   Joel Laxamana to create a full R example and send it, with the completion guidelines, as one package for review
+-   Lovemore Gakava to locate and share the stable draft that incorporated earlier feedback
+-   Christine to present the single-table proposal and the placement of the version column to the wider review group
+-   Christine to raise the appendix proposal with her team and report back
+-   Pradnya Bharambe to update the Section 7.3 name and table header as agreed, and share the outcome of the wider review meeting
+-   The team to prepare two ADRG example documents, one completing Section 7 and one using an appendix
+-   Monthly meetings to continue, with an ad hoc meeting once the updates are ready
+
+## 04Mar2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana
+
+#### **Summary**
+
+Progressed the ADRG completion guideline and the automated generation of Section 7 using Quarto, YAML metadata and AI-assisted code. The appendix on recreating the environment is the main outstanding deliverable.
+
+#### **Key Discussion Points**
+
+**Completion guideline and appendix:**
+
+-   The draft completion guideline has been sent to Christine; no response yet
+-   The appendix remains outstanding; Eric is the preferred owner because of his earlier pilot work
+
+**Implementation example and testing:**
+
+-   Use the Pilot 3 setup as the example for packaging and installation guidance
+-   Tidy and package the current functions so they can be installed and tested against Pilot 3 data
+-   Both attendees to look for studies within their own companies to rerun ADRG generation, without sharing data
+
+**Quarto template and automation:**
+
+-   Convert the ADRG template into a Quarto (QMD) master template, populated from a YAML configuration file and function outputs
+-   Templates call deterministic functions, with AI assistance limited to controlled stages, to avoid hallucinated content
+-   Automation effort to focus on Section 7; the other sections are the same for R and SAS
+-   Lovemore demonstrated a proof of concept that assembles a study document with figures and a Word download
+-   A QMD extracted from the Word template rendered to HTML and PDF; the Word output still has table-formatting and special-character issues
+-   Aim to show progress by June
+
+#### **Action Items**
+
+-   Lovemore Gakava to ask Eric for help completing the appendix
+-   Joel Laxamana to use the Pilot 3 setup as the implementation example and regenerate it with the package functions
+-   Lovemore Gakava and Joel Laxamana to each identify example studies in their companies for testing
+-   Lovemore Gakava to share the extraction code and QMD with Joel, add the template elements to the codebase and notify the team
+-   Joel Laxamana to see whether someone can be assigned to the QMD templating work
+-   Lovemore Gakava to email Pradnya about the planned release timing
+
+## 06Feb2026
+
+**Meeting:** PHUSE & FDA (R open-source ADRG feedback and guidance)
+
+**Attendees:** Lovemore Gakava, Joel Laxamana, Eric Nantz, Sam Parmar, Christine Rossin, Pradnya Bharambe, Hye Soo Cho, Youn Kyeong Chang
+
+#### **Summary**
+
+Reviewed the updated ADRG template, in particular Section 7.3, which now supports both open-source and proprietary packages, and how the completion guidelines should align with it. Agreed that instructions for recreating the R environment go in an appendix of the ADRG, and set a goal to have the documents ready for leadership review by the end of the month.
+
+#### **Key Discussion Points**
+
+**Template and completion guidelines:**
+
+-   The completion guidelines need to align with the updated template
+-   Open question whether the guidance for R submissions should be a standalone document or part of the existing completion guidelines; a balanced level of detail was preferred
+-   Agreed to revisit the completion guidelines in a later meeting
+
+**Software configuration table:**
+
+-   Agreed on the placement of the new software configuration table in the completion guidelines
+-   Proposed removing WSL and Docker Desktop from the table, based on FDA feedback
+-   Submission tables for SAS and R should be generic enough to accommodate future software
+
+**Proprietary versus open-source packages:**
+
+-   The section should clearly distinguish proprietary from open-source packages; a column indicating which applies was proposed
+-   Debated listing the R functions used in programs versus listing R packages only; functions are documented in package manuals, and packages should be listed without redundancy
+-   Both the SAS and the R tables stay in Section 7.3; the section heading may change to make clear it covers both
+
+**Environment recreation:**
+
+-   Consensus to include instructions for recreating the R environment in an appendix of the ADRG, and not in a separate document
+
+#### **Action Items**
+
+-   Joel Laxamana to compile the completion guidelines for Section 7 and send them to Christine and Pradnya, for inclusion in the completion guidelines or as a standalone document
+-   Joel Laxamana to ensure the instructions for recreating the environment for open-source submissions are included in the appendix of the ADRG
+-   Lovemore Gakava to coordinate the team's review of the updated documents before they are sent to Christine
+
+## 21Jan2026
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana
+
+#### **Summary**
+
+First meeting of the year. Reviewed Section 7 of the ADRG template and the draft completion guideline ahead of the February meeting with the FDA. Only brief notes were captured for this meeting.
+
+#### **Key Discussion Points**
+
+-   Reviewed the Section 7 content: software configurations, program submissions, and how routines, macros and functions are described in the guidelines
+-   Discussed how dependencies and R analysis packages should be documented against FDA requirements
+-   Discussed removing the version column and combining Sections 7.3 and 7.4
+-   Reviewed the installation process; FDA agreement is needed on how much user-manual content is necessary
+-   Agreed to standardise document formatting in preparation for the FDA meeting
+-   Noted that the completion guidelines and the R package updates need separate approvals
+-   Discussed re-engaging working group members who have not attended recently
+
+## Archive
+
+-   [2025](minutes/2025.qmd): 12Nov2025 to 08Jan2025 (17 meetings)
+-   [2024](minutes/2024.qmd): 11Dec2024 to 04Sep2024 (6 meetings)

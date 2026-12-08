@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Minutes 2024 – PHUSE WG : Open-Source Metadata Documentation (OSDocuMeta)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">PHUSE WG : Open-Source Metadata Documentation (OSDocuMeta)</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../minutes.html"> 
+<span class="menu-text">Minutes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../references/problem_statement.html"> 
+<span class="menu-text">Problem Statement</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../aboutus.html"> 
+<span class="menu-text">About Us</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#sep2024" id="toc-sep2024" class="nav-link active" data-scroll-target="#sep2024">04Sep2024</a></li>
+  <li><a href="#sep2024-1" id="toc-sep2024-1" class="nav-link" data-scroll-target="#sep2024-1">18Sep2024</a></li>
+  <li><a href="#oct2024" id="toc-oct2024" class="nav-link" data-scroll-target="#oct2024">16Oct2024</a></li>
+  <li><a href="#nov2024" id="toc-nov2024" class="nav-link" data-scroll-target="#nov2024">13Nov2024</a></li>
+  <li><a href="#nov2024-1" id="toc-nov2024-1" class="nav-link" data-scroll-target="#nov2024-1">27Nov2024</a></li>
+  <li><a href="#dec2024" id="toc-dec2024" class="nav-link" data-scroll-target="#dec2024">11Dec2024</a></li>
+  </ul>
+<div class="quarto-other-links"><h2>Other Links</h2><ul><li><a href="https://github.com/phuse-org/OSDocuMeta"><i class="bi bi-link-45deg"></i>Github</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Minutes 2024</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Archived minutes of the 2024 meetings. See <a href="../minutes.html">Minutes</a> for the current page and other years.</p>
+<section id="sep2024" class="level2">
+<h2 class="anchored" data-anchor-id="sep2024">04Sep2024</h2>
+<p><strong>Attendees:</strong> Lovemore Gakava, Nicholas Masel, Steven Haesendonckx, Joel Laxamana, Hanming Tu<br>
+<strong>Facilitator:</strong> Joel Laxamana</p>
+<section id="agenda" class="level4">
+<h4 class="anchored" data-anchor-id="agenda">Agenda :</h4>
+<ol type="1">
+<li>Introduce ourselves and what we want to get out of this WG.</li>
+<li>Discuss and decide how we want to start this off and pick a template document we want to work with first (e.g.&nbsp;ADRG).</li>
+<li>How we want to track our work (e.g.&nbsp;github project board - create issues and self-assign to the work we feel comfortable doing)</li>
+<li>Frequency of our catch-ups to get status updates on work.</li>
+<li>Discuss FDA quarterly meeting presentation :</li>
+</ol>
+<p>Hope this time works for you. If not, please let me know. First action is to create a set of slides to present at FDA quarterly meeting : 16 October at 14:00 BST. I was thinking we can create quarto md slides.</p>
+</section>
+<section id="discussionissuesactions" class="level4">
+<h4 class="anchored" data-anchor-id="discussionissuesactions">Discussion/Issues/Actions :</h4>
+<ol type="1">
+<li>KO meeting 04Sep2024.</li>
+<li>First draft of slides due 13Sep2024 (or sooner).</li>
+</ol>
+<ul>
+<li>Intro : List out the current ADRG template we have now and how we want to update the template to include open-source metadata - Lovemore</li>
+<li>Within the current ADRG from Pinnacle 21 vs an ADRG where Open-source submission was used, list out the differences and note these differecnes as the updates we want to make to the current ADRG template to be Open-Source friendly.
+<ul>
+<li>e.g., List out all of the tables in this ADRG, <a href="https://github.com/RConsortium/submissions-pilot3-adam-to-fda/blob/main/m5/datasets/rconsortiumpilot3/analysis/adam/datasets/adrg.pdf">here</a>, that we can automate and generate sourcing available metadata
+<ul>
+<li>1.2 Study Data Standards and Dictionary Inventory (Can this come from the TS SDTM domain?)</li>
+<li>3.1 Core Variables (come from the define.xml specificaions)</li>
+<li>4.2 Data Dependencies (may need to some code scraping to read through each ADaM program and identify any other ADaMs being sourced in to create the ADaM)</li>
+<li>5.2 Analysis Datasets (read in all of the .xpts in the submission package to extract the metadata for each ADaM to fill in this table)</li>
+<li>6.2 Issues Summary (extract report from P21)</li>
+<li>7.2 ADaM Programs (read in all of the .xpts in the submission package to extract the list of ADaMs and it’s label for each ADaM to fill in this table)</li>
+<li>7.3 Analysis Output Programs (this one may be tricky as there are many study specific Selection Criteria to include)</li>
+<li>7.4 Proprietary R Packages (Joel has some code for this, in R, essentially using SessionInfo() and {renv})</li>
+<li>eCTD structure.</li>
+</ul></li>
+</ul></li>
+<li>With these listed updates we want to make, we can utilize metadata to help fill in this information in the ADRG (Let’s list write out specifications as to where )</li>
+<li>Challenge the file format delivered to the FDA, not only .pdf, but can we additionally submit .qmd files (or other file formats) as well so that the ADRG can be reproduced on the Agency side to help better click on code from the ADRG to help execute. Note : <a href="https://www.fda.gov/media/85816/download">eCTD specifications</a> say we can submit .qmd for analysis, but can we also submit it as a form of ADRG documentation.</li>
+<li>Do we want to bring up the possibility of creating an open-source package for this to help automate the use of metadata in the ADRG documentation.</li>
+</ul>
+<ol start="3" type="1">
+<li>Review and Feedback due 20Sep2024.</li>
+</ol>
+<ul>
+<li>Things to think about :
+<ul>
+<li>We want this template to be able to support multiple open-source languages. Currently, R is the go-to in Clinical Trial submission now in the industry for open-source. Do we want to create an ADRG based on R as first go or do we want to add the complexity of having to think about multiple open-source programming languages? It would be good to keep the template as simple and user-friendly as possible. Have a think offline.</li>
+</ul></li>
+</ul>
+</section>
+<section id="actions" class="level4">
+<h4 class="anchored" data-anchor-id="actions">Actions:</h4>
+<ol start="4" type="1">
+<li>Update and finalize slides due 27Sep2024.</li>
+<li>Practice presentation due TBD (anytime between 4 &amp; 6)</li>
+<li>Present 16Oct2024</li>
+</ol>
+<ul>
+<li><p>Nicholas Masel to</p>
+<ul>
+<li><p>find someone from CDISC as a POC for any questions we may have during this project.</p></li>
+<li><p>add Steven H. from JnJ to this WG - Haesendonckx, Steven [JRDBE] <a href="mailto:shaesen2@ITS.JNJ.com" class="email">shaesen2@ITS.JNJ.com</a></p></li>
+</ul></li>
+<li><p>Hanming to</p>
+<ul>
+<li><p>find out who from the FDA can get us invited to the next FDA quarterly meeting.</p></li>
+<li><p>who will be the assigned FDA person(s) moving forward to collaborate with us on this project.</p></li>
+</ul></li>
+<li><p>Joel to create base .qmd slides for FDA meeting.</p></li>
+<li><p>All to contribute to the .qmd slides per the timelines above.</p></li>
+</ul>
+</section>
+</section>
+<section id="sep2024-1" class="level2">
+<h2 class="anchored" data-anchor-id="sep2024-1">18Sep2024</h2>
+<p><strong>Attendees:</strong> Lovemore Gakava, Nicholas Masel, Steven Haesendonckx, Joel Laxamana, Hanming Tu<br>
+<strong>Facilitator:</strong> Joel Laxamana</p>
+<section id="agenda-1" class="level4">
+<h4 class="anchored" data-anchor-id="agenda-1">Agenda :</h4>
+<ol type="1">
+<li><p>Get google accounts from the team members to collaborate on google slides for FDA quarterly meeting presentation : <a href="https://docs.google.com/presentation/d/1LI8LmJDYTegKMLlJmVlH3iFEF9KO24gchKtM4X1DfG4/edit?usp=sharing">Enhancing Clinical Trials FDA Submission Documentation through the Power of Metadata - OSDocuMetaWG</a></p></li>
+<li><p>We should connect with the PHUSE WG who created the ADRG templates initially.</p></li>
+<li><p>We should connect with FDA, Paul and HyeSoo, YounKyeong to gain feedback on where they can see Open-Source documentation can go for FDA submissions.</p></li>
+</ol>
+</section>
+<section id="discussionissuesactions-1" class="level4">
+<h4 class="anchored" data-anchor-id="discussionissuesactions-1">Discussion/Issues/Actions :</h4>
+<ol type="1">
+<li><p>Ensure everyone has access to collaborate and edit the google slides by end of the week.</p></li>
+<li><p>We need to draft these slides by the end of next week then send to team to review.</p></li>
+<li><p>Finalize these slides by the end of the Month.</p></li>
+<li><p>The slides have assignments on them so we know who is working on which content, but feel free to collaboarate on each others content as needed.</p></li>
+<li><p>Joel to send email for bullet 3.</p></li>
+<li><p>Lovemore to send email for bullet 2.</p></li>
+</ol>
+</section>
+</section>
+<section id="oct2024" class="level2">
+<h2 class="anchored" data-anchor-id="oct2024">16Oct2024</h2>
+<p><br>
+<strong>Attendees:</strong> Lovemore Gakava, Nicholas Masel, Steven Haesendonckx, Joel Laxamana<br>
+<strong>Facilitator:</strong> Joel Laxamana</p>
+<section id="agenda-2" class="level4">
+<h4 class="anchored" data-anchor-id="agenda-2"><strong>Agenda:</strong></h4>
+<ol type="1">
+<li><p>Announcement :</p>
+<ul>
+<li>Presented at PHUSE/FDA Quarterly meeting today. See ‘Home’ page for presentation slides.</li>
+</ul></li>
+<li><p>Feedback from team on ADRG Template Updates and Process - PHUSE/FDA Quarterly meeting presentation.</p>
+<ul>
+<li><p><a href="https://drive.google.com/file/d/1C3DNZaGuEiQYqKlocLPuNDgUoOVAGbpI/view?usp=drive_link">Pre-recording</a></p></li>
+<li><p><a href="https://docs.google.com/presentation/d/102NiwqffXKVK5v83kc--MMdEnYsDIZJ4/edit?usp=drive_link&amp;ouid=103991081896680964420&amp;rtpof=true&amp;sd=true">Slides</a></p></li>
+</ul></li>
+<li><p>Coordination and Feedback from Key Stakeholders</p></li>
+<li><p>Future Meetings and Next Steps</p></li>
+</ol>
+</section>
+<section id="discussionissuesactions-2" class="level4">
+<h4 class="anchored" data-anchor-id="discussionissuesactions-2"><strong>Discussion/Issues/Actions :</strong></h4>
+<section id="feedback-on-adrg-template-updates-and-process" class="level5">
+<h5 class="anchored" data-anchor-id="feedback-on-adrg-template-updates-and-process"><strong>Feedback on ADRG Template Updates and Process:</strong></h5>
+<ul>
+<li><p><strong>Feedback from Team Members:</strong></p>
+<ul>
+<li><p>Presentation went well.</p></li>
+<li><p>The team is awaiting feedback from a key colleague from Pfizer, Christine Rossin who has a stake in updating the ADRG.</p></li>
+<li><p>The necessity of ensuring the ADRG updates align with the expectations of stakeholders. For our first delivery do we want to include everything we mentioned in our slides or piece-meal our work and deliver in iterative approaches with timelines for each milestone?</p></li>
+</ul></li>
+</ul>
+</section>
+<section id="external-feedback" class="level5">
+<h5 class="anchored" data-anchor-id="external-feedback"><strong>External Feedback:</strong></h5>
+<ul>
+<li><p>Plan to check in with Mike Stackhouse to get his input after he reviews the meeting recording.</p></li>
+<li><p>Need to get insights from an FDA contact (Nick’s mention) if they were on this morning’s PHUSE/FDA Quarterly call.</p></li>
+</ul>
+</section>
+<section id="coordination-and-feedback-from-key-stakeholders" class="level5">
+<h5 class="anchored" data-anchor-id="coordination-and-feedback-from-key-stakeholders"><strong>Coordination and Feedback from Key Stakeholders:</strong></h5>
+<ul>
+<li><p><strong>David Epstein’s Role:</strong></p>
+<ul>
+<li>David Epstein, involved with ADRG template work in the past, might provide valuable input and help engage more contributors.</li>
+</ul></li>
+<li><p>Communication with David planned post-meeting to gather and facilitate feedback, potentially via GitHub or alternative platforms for those without GitHub accounts.</p></li>
+</ul>
+</section>
+<section id="future-communications" class="level5">
+<h5 class="anchored" data-anchor-id="future-communications"><strong>Future Communications:</strong></h5>
+<ul>
+<li><p>Follow-up emails post-meeting to ensure any unanswered questions are collected and addressed.</p></li>
+<li><p>Nick will check for additional FDA members interested in the ADRG updates during the upcoming PHUSE meeting.</p></li>
+</ul>
+</section>
+<section id="enhancements-and-tools" class="level5">
+<h5 class="anchored" data-anchor-id="enhancements-and-tools"><strong>Enhancements and Tools:</strong></h5>
+<ul>
+<li><p>Discussed creating a tool and an R package to bring in metadata effectively.</p></li>
+<li><p>Importance of standardizing the ADRG template for future open-source submissions to drive consistency and efficiency in the industry.</p></li>
+</ul>
+</section>
+<section id="future-meetings-and-next-steps" class="level5">
+<h5 class="anchored" data-anchor-id="future-meetings-and-next-steps"><strong>Future Meetings and Next Steps:</strong></h5>
+<ul>
+<li><p><strong>Internal Coordination:</strong></p>
+<ul>
+<li><p>Plan to migrate ADRG quarto markdown file to the PHUSE git area to continue work on this.</p></li>
+<li><p>Testing the reproduction of the ADRG with metadata approaches. See List of other Metadata Opportunities slide in presentation.</p></li>
+</ul></li>
+<li><p><strong>Timeline and Deliverables:</strong></p>
+<ul>
+<li><p>Aim to schedule the next working group kickoff by mid-November.</p></li>
+<li><p>Assignments on updating ADRG to be determined.</p></li>
+<li><p>Emphasis on clear planning and setting deliverable dates.</p></li>
+</ul></li>
+<li><p><strong>Communication Plans:</strong></p>
+<ul>
+<li><p>Regular updates and feedback sessions to ensure all members are aligned.</p></li>
+<li><p>Initiatives to include new members from upcoming meetings and engagements.</p></li>
+</ul></li>
+</ul>
+</section>
+<section id="action-items" class="level5">
+<h5 class="anchored" data-anchor-id="action-items"><strong>Action Items:</strong></h5>
+<ol type="1">
+<li><p><strong>Follow-Up with Key Contacts:</strong></p>
+<ul>
+<li><p>Nicholas to follow up with Mike Stackhouse as well as others in the PHUSE meeting this coming Friday, 18Oct2024, regarding any further feedback or points to consider before we begin work.</p></li>
+<li><p>Joel to contact David Epstein regarding additional member engagement and feedback collection methods from the audience in the FDA quarterly meeting this morning.</p></li>
+</ul></li>
+<li><p><strong>Prepare for Next Meetings:</strong></p>
+<ul>
+<li><p>Joel to prepare the ADRG markdown file for migration and further testing.</p></li>
+<li><p>Schedule next working group meeting in November 2025 and ensure clear objectives and tasks are assigned.</p></li>
+</ul></li>
+</ol>
+</section>
+</section>
+</section>
+<section id="nov2024" class="level2">
+<h2 class="anchored" data-anchor-id="nov2024">13Nov2024</h2>
+<p><br>
+<strong>Attendees:</strong> Lovemore Gakava, Nicholas Masel, Joel Laxamana, Eric Nantz, Sam Parmar<br>
+<strong>Facilitator:</strong> Joel Laxamana</p>
+<section id="agenda-3" class="level4">
+<h4 class="anchored" data-anchor-id="agenda-3"><strong>Agenda:</strong></h4>
+<ol type="1">
+<li>House cleaning</li>
+<li>Updates since FDA quartlery meeting presentation</li>
+<li>ADRG discussion and steps to consider moving forward.</li>
+<li>Actions</li>
+</ol>
+</section>
+<section id="discussionissuesactions-3" class="level4">
+<h4 class="anchored" data-anchor-id="discussionissuesactions-3">Discussion/Issues/Actions</h4>
+<section id="house-cleaning" class="level5">
+<h5 class="anchored" data-anchor-id="house-cleaning"><strong>House Cleaning:</strong></h5>
+<ol type="1">
+<li><p>Website updated with quarterly presentations to the FDA.</p></li>
+<li><p>Added last month’s minutes and actions.</p></li>
+</ol>
+</section>
+<section id="updates-since-fda-quarterly-meeting" class="level5">
+<h5 class="anchored" data-anchor-id="updates-since-fda-quarterly-meeting"><strong>Updates since FDA quarterly meeting:</strong></h5>
+<ul>
+<li><p>No further feedback from the FDA quarterly meeting yet; efforts to reach out to David will continue.</p></li>
+<li><p>Christine Rossin will be contacted by Nick for assistance with ADRG review, including Sam P. in the correspondence.</p></li>
+</ul>
+</section>
+<section id="adrg-discussion-and-review" class="level5">
+<h5 class="anchored" data-anchor-id="adrg-discussion-and-review"><strong>ADRG Discussion and review:</strong></h5>
+<ul>
+<li><p>Discussion with Eric and Sam on using Quarto to generate ADRG and sending it as an HTML file in the eSUB package.</p></li>
+<li><p>Need to support hybrid approaches for ADRG versioning (considering various languages, including SAS).</p></li>
+<li><p>Include Christine Rossin in future meetings to discuss ADRG maintenance.</p></li>
+<li><p>Contact vendors like P21 and CDISC core about the ADRG templates and discuss how the enhanced open-source ADRG will integrate. Christine might provide insights on how P21 sources templates from PHUSE WG.</p></li>
+<li><p>Eric and Sam have joined the team.</p></li>
+</ul>
+</section>
+<section id="actions-1" class="level5">
+<h5 class="anchored" data-anchor-id="actions-1"><strong>Actions:</strong></h5>
+<ul>
+<li><p>Ask Sam to share FDA guidance on mandatory ADRG sections.</p></li>
+<li><p>Create specifications for sourcing metadata from the eCTD structure to generate the ADRG.</p></li>
+<li><p>Nick to contact Christine for the next meeting on 11 December 2024.</p></li>
+</ul>
+<!-- -->
+<ul>
+<li><p>Consider moving Pilot 3 <code>adrg.qmd</code> to the PHUSE working project repository.</p></li>
+<li><p>Begin programming functions to create metadata information for the ADRG, with reference to Slide 7 of the provided presentation.</p></li>
+<li><p>Templatize open-source instructions for unpacking and re-executing analysis from the eSUB package in eCTD structure.</p></li>
+</ul>
+</section>
+</section>
+</section>
+<section id="nov2024-1" class="level2">
+<h2 class="anchored" data-anchor-id="nov2024-1">27Nov2024</h2>
+<p><strong>Attendees:</strong> Lovemore Gakava, Nicholas Masel, Joel Laxamana, Sam Parmar<br>
+<strong>Guest(s):</strong>Christine Rossin (Guest from PHUSE ADRG WG)<br>
+<strong>Facilitator:</strong> Joel Laxamana</p>
+<section id="agenda-4" class="level4">
+<h4 class="anchored" data-anchor-id="agenda-4"><strong>Agenda</strong></h4>
+<ul>
+<li><p>House Cleaning</p></li>
+<li><p>Updates from actions since last meeting</p></li>
+<li><p>New Topics</p></li>
+<li><p>Actions.</p></li>
+</ul>
+</section>
+<section id="house-cleaning-1" class="level4">
+<h4 class="anchored" data-anchor-id="house-cleaning-1"><strong>House Cleaning</strong></h4>
+<ul>
+<li><p>Minutes and actions from the last meeting added (follow-up).</p></li>
+<li><p>Q4 reports submitted by Lovemore (<a href="https://drive.google.com/file/d/1468KYPejuBPo8AVlxmA7-I60oQq6ahB6/view?usp=drive_link">link</a>).</p></li>
+<li><p>New members added to the working group’s <a href="https://drive.google.com/drive/folders/1MsSA2hHLdrqbjN-HvxWzLkhWoT9Rze9Y?usp=drive_link">G-drive</a>.</p>
+<ul>
+<li>PHUSE WG does have a dedicated workspace to collaborate and save our Project WG files. Contact Alexandra Pearce (<a href="https://advance.hub.phuse.global/wiki/spaces/WEL/pages/26817363/Communication+of+Version+Metadata+for+Open-Source+Languages">link</a>).</li>
+</ul></li>
+</ul>
+</section>
+<section id="updates-since-last-meeting" class="level4">
+<h4 class="anchored" data-anchor-id="updates-since-last-meeting"><strong>Updates since last meeting</strong></h4>
+<ul>
+<li><p>FDA guidance on mandatory ADRG sections shared by Sam (details provided by Sam below).</p>
+<p><img src="../references/ADRG required sections Screenshot 2024-11-27 145157.png" class="img-fluid"></p></li>
+<li><p>Create specifications for sourcing metadata from the eCTD structure to generate the ADRG.</p>
+<ul>
+<li>Joel drafted a template for specifications on sourcing metadata for the ADRG (<a href="https://docs.google.com/document/d/1cxwenwSCa_Xh4dw-bqCcWVmYnjjGMgb3X3DGDCflktU/edit?usp=drive_link">link</a>).</li>
+</ul></li>
+<li><p>Nick to contact Christine for the next meeting</p>
+<ul>
+<li><p>Christine was able to join today’s meeting.</p></li>
+<li><p>Continued conversations with her will be needed for input on the updated ADRG.</p></li>
+</ul></li>
+<li><p>Moving Pilot 3 adrg.qmd to the PHUSE working project repository</p>
+<ul>
+<li>Paused as further discussions with P21, CDISC Core and ADRG PHUSE WG still need to be had to align steps for us to contribute.</li>
+</ul></li>
+<li><p>Programming functions for ADRG metadata creation.</p>
+<ul>
+<li>Paused as further discussions with P21, CDISC Core and ADRG PHUSE WG still need to be had to align steps for us to contribute.</li>
+</ul></li>
+<li><p>Templatizing open-source instructions for unpacking and re-executing analysis</p>
+<ul>
+<li>Paused as further discussions with P21, CDISC Core and ADRG PHUSE WG still need to be had to align steps for us to contribute.</li>
+</ul></li>
+</ul>
+</section>
+<section id="new-topics-brought-up-with-christine-r." class="level4">
+<h4 class="anchored" data-anchor-id="new-topics-brought-up-with-christine-r."><strong>New topics brought up with Christine R.</strong></h4>
+<ul>
+<li><p>Collaboration with Christine Rossin on reviewing the ADRG:</p>
+<ul>
+<li><p>Christine shared the current ADRG that is in review (unfortunatley public review has been closed, but we are asking for inclusion in the ADRG review).</p></li>
+<li><p>We then shared our Project WG ‘Mission Statement’ and the RCRSWG Pilot 3 ADRG with Christine to review, where some feedback from her included :</p>
+<ul>
+<li><p>Exclude eCTD directory structure.</p></li>
+<li><p>ADRG is an m5 directive, no need to mention m1 folder.</p></li>
+<li><p>P21 pre-populates some ADRG sections, but some require manual sponsor updates.</p></li>
+<li><p>Collaborating with P21 to improve metadata provision for the ADRG.</p></li>
+</ul></li>
+</ul></li>
+</ul>
+</section>
+<section id="actions-2" class="level4">
+<h4 class="anchored" data-anchor-id="actions-2"><strong>Actions</strong></h4>
+<ul>
+<li><p>Identify sections P21 populates and doesn’t populate in the ADRG.</p>
+<ul>
+<li>Joel to review and plan for automation contribution.</li>
+</ul></li>
+<li><p>Determine how to contribute to automation for new ADRG versions. Needs discussion for supporting hybrid approaches (various languages).</p>
+<ul>
+<li><p>Lovemore (and Sam P.) to get in contact with Christine R. We can still invite Christine to future meetings as needed.</p>
+<ul>
+<li><p>We need to know what the specific changes we want to see updated in the ADRG for open-source submissions as well as the process for submitting updates.</p></li>
+<li><p>We need to know Christine’s preferred method for collaboration.</p></li>
+<li><p>We want to understand the submission process for approval of the updated template.</p></li>
+<li><p>We also want to know the distribution methods for the approved template for the public to use (e.g.&nbsp;Sponsor, Pinnacle 21, CDISC).</p></li>
+</ul></li>
+</ul></li>
+<li><p>Further potential support from other Novo colleagues</p>
+<ul>
+<li>Lovemore to provide colleague’s contact information for joining the WG.</li>
+</ul></li>
+<li><p>Contact Chris Price to find P21 and CDISC core contacts to see if we can get a meeting with them.</p>
+<ul>
+<li>Nick to get in touch with Chris P.</li>
+</ul></li>
+<li><p>Complete metadata <a href="https://docs.google.com/document/d/1cxwenwSCa_Xh4dw-bqCcWVmYnjjGMgb3X3DGDCflktU/edit?usp=drive_link">programming specifications</a> (date to be determined, but work on this can still begin to get our ideas out on ‘paper’).</p></li>
+</ul>
+</section>
+<section id="thoughts-for-next-steps" class="level4">
+<h4 class="anchored" data-anchor-id="thoughts-for-next-steps"><strong>Thoughts for next steps</strong></h4>
+<ul>
+<li><p>Decide on moving Pilot 3 adrg.qmd (further discussion needed).</p></li>
+<li><p>Templatize open-source unpacking/re-executing analysis instructions.</p></li>
+<li><p>Contact Alexandra Pearce regarding the PHUSE WG workspace (optional as current way of working may be fine, per Nick M).</p></li>
+</ul>
+</section>
+</section>
+<section id="dec2024" class="level2">
+<h2 class="anchored" data-anchor-id="dec2024">11Dec2024</h2>
+<p><strong>Attendees:</strong> Nicholas Masel, Sam Parmar, Steven Haesendonckx, Cervan Girard, Eric Nantz<br>
+<strong>Guest(s):</strong><br>
+<strong>Facilitator:</strong> Lovemore Gakava</p>
+<section id="agenda-5" class="level4">
+<h4 class="anchored" data-anchor-id="agenda-5"><strong>Agenda</strong></h4>
+<ul>
+<li><p>House Cleaning</p></li>
+<li><p>Updates from actions since last meeting</p></li>
+<li><p>New Topics</p></li>
+<li><p>Actions.</p></li>
+</ul>
+</section>
+<section id="house-cleaning-2" class="level4">
+<h4 class="anchored" data-anchor-id="house-cleaning-2"><strong>House Cleaning</strong></h4>
+<ul>
+<li><p>Welcome Cervan Girard</p></li>
+<li><p>Minutes and actions from the last meeting added (follow-up).</p></li>
+</ul>
+</section>
+<section id="updates-since-last-meeting-1" class="level4">
+<h4 class="anchored" data-anchor-id="updates-since-last-meeting-1"><strong>Updates since last meeting</strong></h4>
+<ul class="task-list">
+<li><p><label><input type="checkbox" checked="">Further potential support from other Novo colleagues</label></p>
+<ul>
+<li>Lovemore to provide colleague’s contact information for joining the WG.</li>
+</ul></li>
+<li><p><label><input type="checkbox" checked="">Determine how to contribute to automation for new ADRG versions. Needs discussion for supporting hybrid approaches (various languages).</label></p>
+<ul>
+<li><p>Lovemore (and Sam P.) to get in contact with Christine R. We can still invite Christine to future meetings as needed.</p>
+<ul>
+<li><p>We need to know what the specific changes we want to see updated in the ADRG for open-source submissions as well as the process for submitting updates.</p></li>
+<li><p>We need to know Christine’s preferred method for collaboration.</p></li>
+<li><p>We want to understand the submission process for approval of the updated template.</p></li>
+<li><p>We also want to know the distribution methods for the approved template for the public to use (e.g.&nbsp;Sponsor, Pinnacle 21, CDISC).</p></li>
+</ul></li>
+<li><p><em>Status: Lovemore has already emailed Christine, and we’re awaiting her response on how to proceed with the ADRG template review and future collaboration.</em></p></li>
+</ul></li>
+<li><p><label><input type="checkbox">Identify sections P21 populates and doesn’t populate in the ADRG.</label></p>
+<ul>
+<li>Joel to review and plan for automation contribution.
+<ul>
+<li><em>Status - Ongoing. Team is encouraged to review the draft specification by Joel and we can discuss in our next scheduled meeting.</em></li>
+</ul></li>
+</ul></li>
+<li><p><label><input type="checkbox" checked="">Contact Chris Price to find P21 and CDISC core contacts to see if we can get a meeting with them.</label></p>
+<ul>
+<li><p><em>Nick’s feedback from communications with Chris Price:</em></p>
+<p><em>To avoid endorsing proprietary software, Chris recommends not collaborating with Pinnacle 21. Instead, we should develop an open and flexible solution that doesn’t lock sponsors into a specific vendor. Ultimately, we aim to provide a solution that adheres to CDISC core principles while allowing sponsors the freedom to integrate it seamlessly into their existing workflows.</em></p></li>
+<li><p><em>Action: To ensure our approach aligns with industry standards, we’ll invite Sam Hume to explain the role of CDISC core. This will help us integrate CDISC standards into our solution effectively.</em></p></li>
+</ul></li>
+</ul>
+</section>
+<section id="discussion-topics" class="level4">
+<h4 class="anchored" data-anchor-id="discussion-topics"><strong>Discussion Topics</strong></h4>
+<ul>
+<li><p>Confirm collaboration method with Christine R.</p>
+<ul>
+<li><em>Status: ongoing</em></li>
+</ul></li>
+<li><p>Nick to give update on PHUSE/FDA Computational Science Symposium (CSS) potential slot to have a breakout session:</p>
+<ul>
+<li><p><em>Nick reached out to the organizers and it was agreed that at the moment the breakout session will focus on the use of TEAL: industry adoption and the collaborative unified ecosystem.</em></p></li>
+<li><p><em>Action: Discuss with team to decide whether we need a breakout session and if it’s going to be in the EU or US or both session?</em></p></li>
+</ul></li>
+<li><p>Decide on moving Pilot 3 adrg.qmd (further discussion needed).</p>
+<ul>
+<li><p><em>Action: create a repository and use pilot3 or pilot 4 ADRG as starting template.</em></p>
+<ul>
+<li><a href="https://github.com/RConsortium/submissions-pilot4-webR/"><em>https://github.com/RConsortium/submissions-pilot4-webR/</em></a></li>
+</ul></li>
+</ul></li>
+<li><p>Templatize open-source unpacking/re-executing analysis instructions.</p>
+<ul>
+<li><p><em>Discussions:</em></p>
+<ul>
+<li><em><strong>OS computing environment:</strong> The idea of having an OS computing environment was discussed but dismissed as not currently viable due to legal and independence concerns for regulatory authorities.</em>
+<ul>
+<li><em><strong>Accumulus Synergy:</strong> A similar initiative, Accumulus Synergy, was mentioned (<a href="https://www.accumulus.org/">Home - Accumulus Synergy</a>). This platform provides a secure way for life sciences organizations and regulatory authorities to exchange information and collaborate.</em></li>
+<li><em><strong>Scope:</strong> It was decided that further exploration of these ideas is outside the current scope and can be revisited after the first deliverable.</em></li>
+</ul></li>
+</ul></li>
+<li><p><em>Action: Start on draft of an open-source unpacking/re-executing analysis instructions template. (when?)</em></p></li>
+</ul></li>
+</ul>
+</section>
+<section id="action-items-1" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-1"><strong>Action Items:</strong></h4>
+<ul>
+<li><p><strong>PHUSE ADRG Collaboration:</strong> Follow-up with Christine. (<strong>When:</strong> ASAP)</p></li>
+<li><p><strong>CSS Breakout Session:</strong></p>
+<ul>
+<li><p>Decide whether a breakout session is needed.</p></li>
+<li><p>If yes, decide whether it will be EU, US, or both.</p></li>
+<li><p><strong>Deadline:</strong> Before December 18th meeting.</p></li>
+<li><p><strong>Communicate decision to:</strong> Nick.</p></li>
+</ul></li>
+<li><p><strong>ADRG Development &amp; Review:</strong></p>
+<ul>
+<li><p><strong>Create a repository:</strong> Use pilot3 or pilot4 ADRG as a starting template.</p></li>
+<li><p><strong>Review metadata programming specifications:</strong> Provide feedback on specifications.</p></li>
+<li><p><strong>Identify P21 population in ADRG:</strong> Identify sections P21 populates and doesn’t populate.</p></li>
+<li><p><strong>Start drafting</strong> a template for open-source unpacking/re-executing analysis instructions.</p></li>
+<li><p><strong>Deadline for all the above:</strong> Before December 18th meeting (work can begin immediately).</p></li>
+</ul></li>
+<li><p><strong>Automation Contribution Strategy:</strong></p>
+<ul>
+<li><p><strong>Task:</strong> Develop an initial draft of the automation contribution strategy.</p></li>
+<li><p><strong>Deadline:</strong> Before December 18th meeting.</p></li>
+</ul></li>
+</ul>
+<p><strong>Future</strong>:</p>
+<ul>
+<li>To ensure our approach aligns with industry standards, we’ll <strong>invite Sam Hume</strong> to explain the role of CDISC core. This will help us integrate CDISC standards into our solution effectively.</li>
+</ul>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

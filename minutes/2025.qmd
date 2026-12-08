@@ -1,0 +1,1116 @@
+---
+title: "Minutes 2025"
+---
+
+Archived minutes of the 2025 meetings. See [Minutes](../minutes.qmd) for the current page and other years.
+
+## 08Jan2025
+
+**Attendees:** Nicholas Masel, Sam Parmar, Cervan Girard, Eric Nantz\
+**Guest(s):** Christine Rossin (Guest from PHUSE ADRG WG)\
+**Facilitator:** Lovemore Gakava
+
+#### **Agenda**
+
+-   House Cleaning
+
+-   Updates from actions since last meeting
+
+-   Discussion Topics and actions
+
+-   Next Steps
+
+#### **House Cleaning**
+
+-   Minutes and actions from the last meeting added (follow-up).
+
+#### **Updates since last meeting**
+
+-   **CSS Breakout Session:**
+
+    -   [PHUSE/FDA CSS 2025](https://www.phuse-events.org/attend/frontend/reg/thome.csp?pageID=48211&eventID=75&traceRedir=2)
+
+        -   Decide whether a breakout session is needed.
+
+        -   If yes, decide whether it will be EU, US, or both.
+
+        -   **Deadline:** Before December 18th meeting.
+
+    -   **Communicate decision to:** Nick.
+
+        -   Nick, Joel, LG and Cervan to obtain approval from parent companies regarding attendance
+
+        -   Nick to determine if representation is needed from both:
+
+            -   USA
+
+            -   European
+
+            -   Verify European attendance cap/limitations
+
+                -   Note: Current attendance restrictions apply specifically to European participants.
+
+        -   when: ASAP
+
+<!-- -->
+
+-   **PHUSE WG, RCSubWG & FDA : ADRG \@ Wed Dec 18, 2024 7:15am - 8am (PST) ([hyesoo.cho\@fda.hhs.gov](mailto:hyesoo.cho@fda.hhs.gov)) discussion:**
+
+    -   
+
+        ## Feedback/comments?
+
+    -   **Action**:
+
+        -   pushing this topic to 22-Jan-2025 for team to discuss further.
+        -   Upload document to Google drive for team to review.
+            -   who: LG
+            -   when: 15-Jan-2025
+
+<!-- -->
+
+-   **PHUSE ADRG Collaboration:** Follow-up with Christine. (**When:** ASAP)
+
+    -   who: Sam
+
+    -   when: 15-Jan-2025
+
+    -   action: add her to the meeting invite
+
+-   **ADRG Development & Review:**
+
+    -   **Create a repository:** Use pilot3 or pilot4 ADRG as a starting template.
+
+        -   who: LG
+
+        -   when:15-Jan-2025
+
+        -   action: ensure that members have access to the [phuse-org](https://github.com/phuse-org) github organization
+
+        -   repo name : adrg-quarto
+
+    -   **Review metadata programming specifications:** Provide feedback on specifications.
+
+        -   check if everyone has access to Google drive?
+
+            -   **resolved**: everyone has access
+
+        -   when should everyone provide feedback?
+
+            -   when: TBD - pushed to future meeting to discuss the different sections in detail.
+
+    -   **Identify P21 population in ADRG:** Identify sections P21 populates and doesn't populate.
+
+        -   who: Cervan
+
+        -   how: use cdisc pilot study and run it through pinnacle 21 and provide report to team.
+
+        -   when: 22-Jan-2025
+
+        -   Post meeting update: Joel has made a start - see document, https://docs.google.com/document/d/16Pz4NkVP_yC-FsoykENZTaPcV5gDu3LN/edit?usp=sharing&ouid=103991081896680964420&rtpof=true&sd=true. Cervan to review.
+
+    -   **Start drafting** a template for open-source unpacking/re-executing analysis instructions.
+
+        -   who: Steven (we have volunteered you :-)) , LG & Cervan - provide NN example.
+
+        -   when: 22-Jan-2025
+
+        -   action: consider creating a package template to populate the adrg and this might be part of unpacking/re-executing analysis.
+
+-   **Automation Contribution Strategy:**
+
+    -   **Task:** Develop an initial draft of the automation contribution strategy.
+
+        -   drafts of template? to confirm with Joel
+
+    -   when: 15-Jan-2025
+
+-   **Invite Sam Hume** to explain the role of CDISC core.
+
+    -   who: Nick
+
+    -   when: Joel and LG to provide timelines to Nick by 15-Jan-2025
+
+#### **Discussion Topics:**
+
+#### Meeting Update - Discussion with Christine
+
+Christine joined the last 20 minutes of the meeting (thanks to Sam's invitation). During her time, we reviewed Hye Soo's comments and discussed the following key points:
+
+#### Key Discussion Points
+
+Regarding Section 7 (Appendix: Instructions to Execute Analysis Programs in R):
+
+-   Christine recommends moving this to a separate supporting document
+
+-   The ADRG template should remain software-neutral
+
+-   We should develop separate completion guidelines for different software (R, SAS, and potential future additions)
+
+#### Next Steps
+
+We need to include Christine in upcoming meetings to determine who will take ownership of writing the R completion guideline and discuss further the content of the template and the R completion guideline.
+
+## 22Jan2025
+
+**Attendees:** Joel Laxamana, Nicholas Masel, Sam Parmar, Cervan Girard, Eric Nantz\
+**Guest(s):**\
+**Facilitator:** Lovemore Gakava
+
+#### **Agenda**
+
+-   House Cleaning
+
+-   Updates from actions since last meeting
+
+-   Discussion Topics and actions
+
+-   Next Steps
+
+#### **House Cleaning**
+
+-   Minutes and actions from the last meeting added (follow-up).
+
+#### **Updates since last meeting**
+
+-   CSS Breakout Session:
+
+    -   Approval for registration from LM granted for Cervan and Lovemore to attend the PHUSE/FDA CSS 2025 – Utrecht, the Netherlands
+
+-   PHUSE WG, RCSubWG & FDA : ADRG
+
+    -   Action: setup follow-up meeting with FDA(HyeSoo, Paul and YounKyeong) to have alignment with Christine's PHUSE ADRG group's effort.
+
+<!-- -->
+
+-   ADRG Development & Review
+
+    -   Confirmed that everyone now has access to the github repos
+
+#### **Discussion Topics:**
+
+#### Key Discussion Points
+
+**Qn**: Do regulatory agencies run the code that sponsors submit?
+
+**Discussion**: Based on teams experience sponsors submit readable and executable code.
+
+**Action**: Cervan and Lovemore to share the R submission by Novo in the next meeting.
+
+#### Next Steps
+
+Start working on the specification for writing reproducible code for the ADRG sections.
+
+## 05Feb2025
+
+**Attendees:** Sam Parmar, Cervan Girard, Eric Nantz\
+**Guest(s):** Christine Rossin (Guest from PHUSE ADRG WG)\
+**Facilitator:** Lovemore Gakava
+
+#### **Agenda**
+
+-   House Cleaning
+
+-   Updates from actions since last meeting
+
+-   Discussion Topics and actions
+
+-   Next Steps
+
+#### **House Cleaning**
+
+-   Minutes and actions from the last meeting added (follow-up).
+
+#### **Updates since last meeting**
+
+-   CSS Breakout Session:
+
+    -   Cervan and Lovemore have registered for PHUSE/FDA CSS 2025 in Utrecht, the Netherlands.
+
+-   PHUSE WG, RCSubWG & FDA : ADRG
+
+    -   Meeting is on hold due to FDA reorganization impacting many parts of the agency.
+
+    -   Awaiting confirmation for when they will resume engagement.
+
+#### **Discussion Topics:**
+
+#### Key Discussion Points
+
+Discussion of NN R submission
+
+-   P21 ADRG template usage:
+
+    -   The ADRG from P21 was not used.
+
+    -   A function was used to take conformance results and populate the ADRG template.
+
+    -   Functions were created to dynamically get information for some ADRG sections.
+
+-   Regulatory Feedback
+
+    -   FDA/PMDA and Korean regulatory authorities ran the code and provided feedback/questions.
+
+    -   In some cases, they queried discrepancies between their results and the submitted results.
+
+-   Environment Recreation:
+
+    -   Provided in the ADRG appendix.
+
+Christine's feedback:
+
+-   Agreement reached to write completion guidance document supporting the ADRG template.
+
+-   Encouragement to use the P21 template with pre-populated ADRG sections to reduce errors.
+
+-   Suggestion for alignment meeting with PHUSE ADRG WG and other groups (e.g., Estimands WG) working on ADRG sections.
+
+-   Provided a walkthrough of different ADRG sections.
+
+**Actions**
+
+1.  Start working on an R Analysis Data Reviewer's Guide Completion Guideline.
+
+    -   Future adaptation for any Open Source software.
+
+2.  Christine to organize a meeting with all groups working on updating ADRG sections.
+
+3.  Members to start uploading utility functions used to populate or generate information for ADRG sections.
+
+## 19Feb2025
+
+**Attendees:** Sam Parmar, Nicholas Masel, Joel Laxamana\
+**Guest(s):** Christine Rossin (Guest from PHUSE ADRG WG)\
+**Facilitator:** Lovemore Gakava
+
+#### **Agenda**
+
+-   House Cleaning
+
+-   Updates from actions since last meeting
+
+-   Discussion Topics and actions
+
+-   Next Steps
+
+#### **House Cleaning**
+
+-   Minutes and actions from the last meeting added (follow-up).
+
+#### **Updates since last meeting**
+
+-   PHUSE WG, RCSubWG & FDA : ADRG
+
+    -   We have received confirmation and list of dates of when they will be available for consultation.
+
+#### **Key Discussion Points and Actions**
+
+1.  PHUSE WG, RCSubWG & FDA : ADRG
+
+    **Action**: Joel has setup a meeting invitation which includes our group, FDA and the PHUSE ADRG WG: 2/27, Thursday.
+
+2.  R Analysis Data Reviewer's Guide Completion Guideline
+
+    -   [R for Clinical Study Reports and Submission](https://r4csr.org/submission-package.html) - discuss chapter 14 and 15
+
+        **Action**: Invite the authors of the book(Yilong Zhang, Nan Xiao, Keaven Anderson and Yalin Zhu) to participate in the group. Time to be determined.
+
+3.  Christine to organize a meeting with all groups working on updating ADRG sections and also provide draft ADRG guideline.
+
+    **Update**: Christine to have a discussion with the wider ADRG WG and will let us know of the next steps.
+
+4.  Members uploading utility functions used to populate ADRG sections
+
+    **Update**: The repo `adrg-quarto` has been renamed `adrgrOS` - this repo will now be turned into an R package.we will need to move the *pilot3* and `renv` associated with it to a dev folder. Joel has made `issues` for the different sections of the ADRG.
+
+    **Action**:
+
+    -   Setup the repository as an R package with workflows/actions. *(any volunteers?)*
+
+    -   Members to agree of process of working such as creating of issues, PR, coding standards etc
+
+    -   Members to self assign on issues and start creating the utility functions.
+
+5.  Prepare for CSS
+
+    -   start drafting the presentation material. The abstract had the following as objectives
+
+        -   Preview and provide input on the draft ADRG template designed for open-source statistical programming.
+
+        -   Discuss proposed automated approaches for metadata documentation
+
+        -   Explore preliminary solutions for hybrid submissions using both proprietary and open-source tools
+
+        -   Participate in shaping industry standards for statistical programming documentation by gathering community feedback.
+
+    -   **Action**: setup draft CSS presentation material. Assigned to LG.
+
+## 19Mar2025
+
+**Attendees:** Joel Laxamana, Lovemore Gakava, Nicholas Masel, Eric Nantz\
+**Guest(s):** N/A
+
+**Facilitator:** Joel Laxamana
+
+#### **Agenda**
+
+-   House Cleaning
+
+-   Updates from actions since last meeting
+
+-   Discussion Topics and actions
+
+-   Next Steps
+
+#### **House Cleaning**
+
+-   Minutes and actions from the last meeting added (follow-up).
+
+#### **Updates since last meeting**
+
+-   PHUSE WG, RCSubWG & FDA : ADRG
+
+    -   Agreement between all 3 entities to meet monthly until alignment on ADRG updates for open-source submissions are met.
+
+#### **Key Discussion Points and Actions**
+
+1.  Review of the email discussion between DVOST, Data Standards and RCRSWG-FDA
+
+2.  Ning's work on AI-ing ADRG
+
+3.  Work for ADRGOS Package
+
+4.  CSS agenda
+
+5.  Monthly meetings setup by Joel
+
+#### **Collaboration between DVOST, Data Standards and RCRSWG FDA colleagues.**
+
+-   Written public communication, by the agency, will remain limited until further notice.
+
+-   This is a subcommittee of our current working group (R consortium’s R submission working group) and meets jointly with Christine and PHUSE. We are not a separate working group, but a sub-committee composed of the 3 groups aformentioned.
+
+-   The proposed time (first Friday of each month from 1pm to 2pm, EST) will be set moving forward.
+
+#### **Work on "AI-ing" the ADRG**
+
+-   Open source is beneficial but our approach offers higher accuracy at this time.
+
+-   AI can assist as a code assistant but shouldn’t constitute the entire pipeline to generate the metadata needed in the ADRG.
+
+#### **Work for adrgOS Package**
+
+-   Continue creating functions based on current issues.
+
+-   By the end of the month (issues 6, 8, 10, 12, 14):
+
+    -   High likelihood (#12) that all internal R projects will use `renv`. Our function can utilize `renv` to populate the R package list with additional guidance for sponsors to include any further study-specific installation instructions.
+
+    -   Create branches for each issue to track active and inactive progress.
+
+    -   Dependencies/imports list for the package will be maintained manually by Joel
+
+    -   Setup the repository as an R package with workflows/actions. *(Lovemore and/or Eric)*
+
+    -   Members agreed on process of working
+
+        -   such as creating of issues and corresponding branches to work in
+
+        -   PR to dev branch first
+
+        -   once all functions drafted and working, we can do an initial merge to main for any further testing.
+
+        -   Members to self assign on issues and start creating the utility functions.
+
+#### **Continue CSS preparation**
+
+-   start drafting the presentation material. The abstract had the following as objectives
+
+-   Preview and provide input on the draft ADRG template designed for open-source statistical programming.
+
+-   Discuss proposed automated approaches for metadata documentation
+
+-   Explore preliminary solutions for hybrid submissions using both proprietary and open-source tools
+
+-   Participate in shaping industry standards for statistical programming documentation by gathering community feedback
+
+#### **Next Steps**
+
+-   **Nick M.** to create a development branch in adrgOS (completed)
+
+-   **Team** to start work on adrgOS Package
+
+-   **Nick M**. to create PR templates
+
+-   **Joel** to set up monthly meetings (completed)
+
+-   **Joel to Meet with Christine** at PHUSE US to get current draft ADRG for review (completed and email sent to the team).
+
+-   **LG** Setup draft CSS presentation material. Assigned to LG.
+
+## 16Apr2025
+
+**Attendees:** Lovemore Gakava, Nicholas Masel, Eric Nantz, Sam Parmar\
+**Guest(s):** N/A
+
+**Facilitator:** Joel Laxamana
+
+#### Summary:
+
+Updates were provided on ongoing projects related to the development of the CSS presentation and the ADRG package. L Gakava mentioned the creation of a draft document in Google Drive, which will be refined and shared for feedback. The discussion highlighted challenges with core variables in defined files, noting that different companies have varying practices. Joel emphasized the importance of maintaining standardization in outputs from Pinnacle 21, while the group recognized the need for collaboration to effectively address these challenges.
+
+The team discussed the selection of core variables and the complexities of mapping functions to R packages. Joel shared his approach to managing R packages, including lock files and session information, while L Gakava is developing a generalized function based on team feedback. Sam pointed out that static code analysis may not be sufficient for mapping, referencing LogRx as an example. The conversation underscored the necessity of working with the consortium group to streamline package documentation and ensure clarity in the purpose of dependency information in submissions.
+
+Further discussions focused on the development of a supplementary guidance document for the ADRG and the structure of the ADRG completion guidelines. L Gakava proposed a template for R code usage, while Joel suggested including auto-reproducibility steps in the completion guide. The team acknowledged the need for flexibility in their R package to accommodate varying sponsor approaches and emphasized the importance of aligning their methods with evolving industry standards. Concerns were raised about the impact of changes in Pinnacle 21 on their processes, leading to a suggestion to involve a technical expert from Pinnacle 21 to enhance collaboration and ensure their tools remain relevant.
+
+#### Action Items:
+
+-   L Gakava will refine the outline for the upcoming CSS presentation and circulate it for comments.
+
+-   L Gakava will share the generalized function for core variables with the group for feedback.
+
+-   Joel Laxamana will list out the R packages needed for the project and test the function to ensure it works correctly.
+
+-   Joel Laxamana will follow up with Christine to clarify the information needed for the ADRG versus the R completion package.
+
+-   Eric Nantz will disable some actions in the project until the team is in a better position to start checking.
+
+#### Key Questions:
+
+-   What is the timeline for refining the outline for the CSS presentation?
+
+-   Are we still in agreement on putting the information in the supplementary document?
+
+-   What are the input artifacts needed to do this work?
+
+-   How will the team ensure that the functions developed will meet the needs of both the ADRG and the R completion package?
+
+## 30Apr2025
+
+**Attendees:** Joel Laxamana, Nicholas Masel, Eric Nantz, Sam Parmar, Piotr Pasza Storożenko\
+**Guest(s):** N/A
+
+**Facilitator:** Lovemore Gakava
+
+#### Summary:
+
+The discussion focused on current issues and collaborative efforts within the PHUSE metadata working group, highlighting the importance of open-source contributions in clinical trials. Joel Laxamana addressed the ongoing migration to new systems and the need for accurate documentation, while Lovemore Gakava and Piotr Pasza Storożenko expressed enthusiasm for collaboration. The team reviewed action items from the previous meeting, including responsibilities for compiling necessary packages and clarifying guidance documents.
+
+The group delved into the specifics of the Analysis Data Reviewer Guide (ADRG), discussing the conversion of SAS code to TXT for pilot studies and the acceptable use of R syntax for submissions. They examined the distinctions between various sections of the ADRG, emphasizing the need for clarity in documentation. Piotr Pasza Storożenko and Eric Nantz agreed on the importance of including both package names and functions in the documentation, particularly for FDA reviewers who predominantly use Windows. The conversation also covered the management of system dependencies and the challenges posed by different operating systems.
+
+Regulatory submission practices were a key topic, with Nicholas Masel questioning the necessity of converting .R files to .txt formats. Eric Nantz clarified that .R files are compliant with ECTD specifications, addressing previous confusion. The team discussed the implications of using zip files for packaging submissions, noting that while some instances were accepted, regulatory discussions are ongoing.
+
+L Gakava encouraged the use of RStudio and R Markdown for documentation, while the team agreed on the importance of maintaining simple and accessible documentation practices. The meeting concluded with plans for future collaboration and contributions to open-source initiatives.
+
+#### Action Items:
+
+-   Joel Laxamana will make sure to put up the meeting minutes from last week, including the current meeting notes.
+-   Joel Laxamana will list out the other packages needed for the project and test functions to ensure they work correctly.
+-   Eric Nantz will disable some actions in the project until the team is in a better position to start checking.
+-   Lovemore Gakava will draw up the outline for the CSS presentation and share it with the team before the next meeting.
+-   Lovemore Gakava will summarize the previous meeting with the FDA and discuss it in the next meeting.
+
+#### Key Questions:
+
+-   How will the team ensure that the functions developed will meet the needs of both the ADRG and the R ADRG completion guideline package?
+-   How will the team document the functions and packages used in the ADRG?
+-   What are the key takeaways from the previous meeting with the FDA?
+
+## 14May2025
+
+**Attendees:** Joel Laxamana, Sam Parmar, Lovemore Gakava **Absent:** Nicholas Masel, Eric Nantz, Piotr Pasza Storożenko\
+**Guest(s):** N/A
+
+**Facilitator:** Lovemore Gakava
+
+#### Summary:
+
+The discussion focused on the completion of action items from previous meetings, including the implementation of AI for meeting minutes and the testing of dependency packages. The upcoming CSS presentation was highlighted, with expectations of around 60 attendees, including representatives from PMDA and EMA. The aim is to present their current plans and gather feedback from these regulatory authorities. Lovemore Gakava mentioned the creation of a development folder to organize presentation materials for improved efficiency in future sessions.
+
+The appropriateness of naming the FDA in documentation was addressed, with Joel Laxamana suggesting that they refer to the FDA as members of the R Consortium to avoid direct attribution. The team agreed to present their collaboration with the R Consortium while omitting explicit mentions of the FDA. Gakava outlined the group's objectives, including the development of a standardized template to enhance submission processes. The conversation also touched on transitioning from proprietary software to open-source alternatives, with a focus on language consistency and the benefits of using Quarto.
+
+The meeting included discussions on stakeholder engagement and feedback collection to inform the action plan for ARRA deliverables. Key findings emphasized the need for environmental reproducibility and automated solutions to alleviate manual documentation burdens. Gakava is set to revise the slide deck based on feedback, with plans to distribute it via email.
+
+The group also addressed technical challenges related to QMD file rendering and the management of uncommitted files. Overall, the team expressed optimism about their direction and the potential for future progress, while acknowledging the need for offline discussions to enhance collaboration.
+
+#### Action Items:
+
+-   Joel Laxamana will continue testing the inclusion of dependency packages in addition to the parent packages.
+
+-   Lovemore Gakava will change the phrasing in the presentation to avoid directly naming the FDA and instead refer to the R Consortium.
+
+-   Lovemore Gakava will create a video recording to demonstrate some functions of the R package for the upcoming presentation.
+
+-   Lovemore Gakava will update the slide deck based on the comments received during the meeting.
+
+#### Key Questions:
+
+-   What are the specific challenges faced when transitioning from proprietary software to open-source software?
+    -   Proposed answer: The challenges include package dependencies management, version control complexities, and reproducibility concerns across environments.
+-   How will feedback from regulatory authorities be collected during the presentation?
+    -   Proposed answer: Feedback will be gathered through open questions during the presentation.
+-   Should the presentation include a live demo or a video recording of the functions?
+    -   Proposed answer: A video recording is preferred to avoid technical issues during the presentation.
+
+## 28May2025
+
+**Attendees:** Joel Laxamana, Lovemore Gakava, Nicholas Masel, Eric Nantz **Absent:** Sam Parmar, Piotr Pasza Storożenko, Steven H.\
+**Guest(s):** N/A
+
+**Facilitator:** Lovemore Gakava
+
+#### Summary:
+
+The discussion centered on the progress and challenges related to the ADRG content and its alignment with regulatory expectations. L Gakava recounted positive interactions at the EU CSS session, highlighting the interest from the EMA and the need for regulatory bodies to harmonize their expectations. Joel Laxamana emphasized the importance of creating tools and providing examples to establish standards for ADRG content. The group also discussed the necessity of guidance documents and templates to facilitate the ADRG process, while addressing concerns regarding the use of open-source platforms for regulatory purposes, particularly in light of the FDA's apprehensions about bias.
+
+Further discussions included the feedback received from the EMA and the absence of FDA representatives, with Eric Nantz expressing optimism about the alignment of requirements between the two agencies. Nicholas Masel stressed the urgency of identifying any differences due to ongoing trials involving multiple submissions. The team also explored the potential use of LLMs for ADRG generation and the progress of the pilot project, with Nantz detailing infrastructure challenges and upcoming revisions. The meeting concluded with plans to reconvene in two weeks to continue collaboration on ADRG and SDRG initiatives, with a focus on enhancing processes and ensuring alignment across regulatory bodies.
+
+#### Action Items:
+
+-   L Gakava will reach out to Frank Petavi from EMA when the team is ready to get input on draft documents.
+
+-   Joel Laxamana will ensure Christine joins the next meeting to discuss feedback from Paul, Hyesoo, and Youn.
+
+-   L Gakava will set up a meeting with the person responsible for automating the generation of SDRNG to gather feedback on their process.
+
+-   Eric Nantz will finalize the ADRGs for Pilot 4 and prepare for the revised transfer on June 13th.
+
+#### Key Questions:
+
+-   How can the team ensure alignment between different regulatory authorities regarding the ADRG?\
+    \*\* Proposed answer: The team can facilitate discussions between regulatory authorities to ensure alignment.
+
+## 11Jun2025
+
+Meeting Cancelled
+
+#### Summary email:
+
+Hi, all.
+
+Lovemore and I decided that we can cancel today's meeting and provide updates through email (Lovemore if you are able to remove today's meeting event from our calendars that would be good).
+
+At this time, you may have seen an email from me taking the latest ADRG in public review from Christine Rossin's PHUSE Data Standards group, and I've updated this version with input from the R Consortium RSWG sub-committee HyeSoo, Youn and Paul, with examples of the information we would want to see for a R Submission. The updated version is available for all of us to review if you have any further feedback on it, before we send it back to Christine.
+
+In other news, unfortunatley, Pasza Storozenko , will have to transition off of our PHUSE project due to other priorities. Though he did contribute to a potential ask from the RCRSWG on listing out functions and the packages these functions come from. See here : <https://github.com/phuse-org/adrgOS/issues/12#issuecomment-2917047864> Thanks, Pasza!
+
+As always, other actions are still available for assignment here : <https://github.com/phuse-org/adrgOS/issues>
+
+Lovemore is still working on the ADSL core variables and I will be updating PR <https://github.com/phuse-org/adrgOS/pull/20> given feedback about also adding the first tier dependency packages from parent packages we present in the ADRG.
+
+Once we finalize the R submission ADRG example, through the PHUSE Data Standards gorup, we'll have a better idea of what our adrgOS package needs to deliver and can also begin writing our ADRG completion guides for an R submission. This will then help deliver our remit of having an updated ADRG template for open-source submission, a completion guide focusing on R Submission, including an ADRG example for a R Submisison.
+
+Let me know if you have any further questions or anything else to discuss in our future meetings.
+
+Thanks.
+
+Joel and Lovemore.
+
+## 25Jun2025
+
+**Attendees:** Joel Laxamana, Lovemore Gakava, Eric Nantz **Absent:** Sam Parmar, Piotr Pasza Storożenko, Steven H., Nicholas Masel\
+**Guest(s):** N/A
+
+**Facilitator:** Lovemore Gakava, Joel Laxamana
+
+#### Summary:
+
+The discussion centered on the complexities of core variables from ADSL, with L Gakava highlighting the need for a clear distinction between common and unique variables across different ADaM domains. He proposed creating a comprehensive table to assist sponsors in understanding which ADSL variables are essential for their specific trials. Joel Laxamana supported this by suggesting that all ADSL variables be included as core variables across all atoms, which would streamline the process. They agreed on the importance of documenting this functionality in the R completion guide to enhance clarity for sponsors.
+
+Updates to the ADRG template were reviewed, particularly Section 7, which addresses the submission of programs for analysis data sets. Joel Laxamana incorporated feedback from colleagues, including Eric Nantz, who stressed the importance of documenting CPU architecture for reproducibility. They discussed the balance between general platform statements and specific details in a table format, ultimately agreeing on the current structure while allowing for future enhancements. Additionally, L Gakava and Joel Laxamana explored the functionalities of LogRx and Well, focusing on script execution and data storage, while addressing the challenges of standardizing output titles and the potential need for a metadata system.
+
+The team also examined the extraction of metadata for SAS and R programs, with Joel suggesting that package manuals could sufficiently describe functions, reducing the need for additional metadata. They discussed website formatting issues and the need for automation in the publishing process. L Gakava introduced a data generation tool capable of creating CRF protocols, SAPs, and SAS code from templates, which impressed Eric Nantz and Joel Laxamana. They recognized the tool's potential to enhance the onboarding process for newcomers in the industry and expressed a desire to connect with its developer for further collaboration.
+
+#### Action Items:
+
+-   Lovemore Gakava will prepare a list of core variables from ADSL by the end of the week for review.
+-   Joel Laxamana will share the updated ADRG template with the group for review.
+    -   Post meeting note : R Consortium member, HyeSoo has responded with feedback from their end regarding the ADRG updates. It is now on our group to review and add any further comments before sending to Christine R.
+    -   <https://drive.google.com/file/d/1Fq_VtUBU2ZhEY21vj2G9llqTIoN2PdbC/view?usp=drive_link>
+    -   <https://docs.google.com/document/d/19ajxtpvbkD9KzcPT9f-NvdILnugK1idq/edit?usp=drive_link&ouid=103991081896680964420&rtpof=true&sd=true>
+-   Lovemore Gakava will explore the functionality of LogRx and its implementation for future discussions.
+-   Eric Nantz will investigate the formatting issue on the website and provide feedback.
+    -   Post meeting note : that after including these meeting minutes, Joel has fixed the css issues and website now formatting ok.
+
+#### Key Questions:
+
+-   What is the best way to handle core variables that are not common across all domains and the core variables from ADSL?
+
+    -   **Proposed answer:** The handling of core variables should consider the specific variables that appear in each domain.
+
+-   What is the standard practice for including ADSL variables that are not needed for all atoms?
+
+    -   **Proposed answer:** The inclusion of ADSL variables is often specific to the trial being conducted.
+
+## 06Aug2025 
+
+No new topics.
+
+## 20Aug2025
+
+**Attendees:** Joel Laxamana, Eric Nantz, Nicholas Masel
+
+**Absent\*:** Sam Parmar, Steven H., Lovemore Gakava\
+**Guest(s):** N/A
+
+**Facilitator:** Joel Laxamana
+
+\*Issues with Google meets.
+
+####  **Summary**
+
+Eric Nantz reported that Gen AI Day had over 800 attendees, with recordings available for editing. Joel Laxamana provided an update on the ADRG example set submitted to the PHUSE data standards group and discussed plans for a finalized R example ADRG, an ADRG R completion guide, and an R package to aid ADRG R submissions. Joel Laxamana, Nicholas Masel, and Eric Nantz expressed interest in attending PHUSE US Connect, with Joel Laxamana proposing to present on the ADRG project's history, the R consortium R submission working group, and the importance of the ADRG template. Nicholas Masel and Eric Nantz discussed regulatory feedback and submission formats, with Eric Nantz favoring HTML for its benefits over static PDF.
+
+##### **Details**
+
+-   **Gen AI Day** Eric Nantz reported that Gen AI Day, held yesterday, had a huge turnout with over 800 attendees. Eric Nantz also mentioned that they have the recordings ready for editing and that the domain never has a dull moment.
+
+-   **ADRG Template Update and Next Steps** Joel Laxamana provided an update on the ADRG example set, which has been submitted to the PHUSE data standards group for feedback. Joel Laxamana outlined the three main pieces the group is trying to finalize: using the updated ADRG template for a finalized R example ADRG, which will be part of the new ADRG package for publication, and creating an ADRG R completion guide. Joel Laxamana also mentioned the creation of an R package to help populate information for ADRG R submissions.
+
+-   **PHUSE US Connect Conference Planning** Joel Laxamana expressed interest in participating in PHUSE US Connect in Texas and asked Nicholas Masel about the pavilion session. Nicholas Masel clarified that the pavilion session is like a CSS event, allowing for workshops or Q&A sessions, and would involve a smaller group of people, such as those from working groups or regulatory bodies. Joel Laxamana proposed discussing the history of the ADRG project, the R consortium R submission working group, and the importance of the ADRG template for smooth R submissions. Joel Laxamana also intends to share how the pilots have been used by those working on real studies in the industry and the plans for knowledge sharing, including the three documents and the R package being developed to help fill in metadata for R submission ADRGs.
+
+-   **Discussion on Regulatory Feedback and Format** Nicholas Masel inquired whether regulatory bodies would want assistance in standardizing the unpacking of submissions on their end. Eric Nantz questioned the format of submissions, highlighting the benefits of HTML over static PDF for conveying information and ease of use, as demonstrated in their work for pilot 4. Joel Laxamana reiterated that the content of the R-based ADRG would be crucial for regulatory review, including instructions on reproducing the analysis environment.
+
+-   **Attendance at PHUSE US Connect and Project Progress** Nicholas Masel and Eric Nantz mentioned their interest in attending PHUSE US Connect but noted that they need management approval. Joel Laxamana stated that their attendance also depends on management approval, which is typically granted if their submission is accepted. Joel Laxamana acknowledged a slow pace in the working group due to internal changes and the high-profile industry changes, such as Michael Lawrence no longer being in their role. Joel Laxamana outlined plans to continue working on the R package functions and to start on the R completion guide while awaiting feedback from Christine.
+
+#### **Action Items:**
+
+-   Joel Laxamana will ping Christine again to check the status of the updated ADRG template.
+
+-   Joel Laxamana will work on the R package functions and start on the R completion guide for the ADRG.
+
+-   Joel Laxamana will send out new actions to the group and look into switching the meeting platform to Zoom.
+
+## 03Sep2025
+
+**Attendees:** Joel Laxamana, Lovemore Gakava
+
+**Absent:** Sam Parmar, Steven H., Nicholas Masel, Eric Nantz
+
+**Guest(s):** N/A
+
+**Facilitator:** Joel Laxamana
+
+#### **Summary**
+
+Joel Laxamana provided updates on the working group progress, noting that internal workload has limited his availability for package development. He highlighted that the group is waiting for feedback from Christine Rossin's standards group on the ADRG template before proceeding with significant work. The discussion emphasized the importance of prioritizing the ADRG completion guide alongside the R package development.
+
+The team discussed the strategic approach moving forward: creating a QMD shell/template based on expected template direction, developing functions to populate the ADRG, and drafting the completion guideline document. Lovemore Gakava demonstrated the "whirl" (W-H-I-R-L) package from Novo Nordisk, now available on CRAN and part of pharmaverse, which automatically generates detailed execution logs with session info, package dependencies (both direct and indirect), and can be used to extract metadata for ADRG sections.
+
+#### **Key Discussion Points**
+
+**Current Status and Priorities:**
+
+-   The working group has slowed due to back-and-forth with FDA and Christine's standards group on the ADRG template
+-   Limited feedback received from FDA quarterly meeting presentation
+-   Team members (Eric, Sam, Steven) are focused on Pilot 5 work in the R Consortium
+-   Need to establish stricter timelines and utilize GitHub issues for task assignment
+
+**Strategic Approach:**
+
+-   Create QMD shell based on anticipated template structure, with placeholders for uncertain sections
+-   Develop R package functions to populate ADRG sections
+-   Draft R completion guideline to accompany the example
+-   Work in parallel on these deliverables rather than waiting for final template
+
+**Key Deliverables Targeted for End of Year:**
+
+1.  Draft R completion guide
+2.  Full R example ADRG using Quarto
+3.  Core R package functions to generate ADRG content
+
+**Presentation Plans:**
+
+-   Joel submitted abstract for PHUSE US Connect in Texas to demonstrate progress
+-   Plans to demo Quarto-generated ADRG example and R package functions
+-   Aim to show how functions can read data and generate ADRG content
+
+**Technical Discussion:**
+
+-   Reviewed R package development best practices
+-   Discussed the "whirl" package capabilities for:
+    -   Running R, QMD, and Python scripts
+    -   Generating comprehensive execution logs
+    -   Capturing session info, package dependencies, environmental variables
+    -   Extracting metadata in machine-readable format for ADRG sections
+-   Discussed potential to leverage existing solutions like whirl for ADRG metadata needs
+-   Joel expressed interest in potentially using whirl for the function he's developing to list R programs and functions used
+
+**Working Approach:**
+
+-   Lovemore Gakava to draft initial QMD file based on pilot 3 work
+-   Technical experts can refine and optimize the code
+-   Focus on getting drafts in place rather than perfect solutions
+-   Joel working on R programs listing function and functions used within programs
+
+#### **Action Items:**
+
+-   **Lovemore Gakava** to take pilot 3 QMD file, align it with expected template direction, and have draft ready by next Wednesday (Sep 10) for team review before the following meeting (Sep 17)
+
+-   **Joel Laxamana** to update his R programs listing function to include column for functions used in those programs by next Friday (Sep 12)
+
+-   **Lovemore Gakava** and **Joel Laxamana** to organize a session next week to teach Joel how to source functions from the package and call it as a package (Cervan to join when back from holiday for deeper technical session)
+
+-   **Team** to review draft QMD file and provide input for next meeting
+
+-   **Team** to continue working on R package functions that can be plugged into the QMD template
+
+-   **Lovemore Gakava** to share whirl package link and documentation with Joel
+
+#### **Key Questions:**
+
+-   How can we best utilize team members who are currently focused on other priorities?
+
+    -   **Proposed answer:** Use GitHub issues to assign specific, manageable tasks with clear timelines
+
+-   Should we continue waiting for Christine's final template or proceed with our best understanding?
+
+    -   **Agreed approach:** Proceed with draft based on expected direction, with placeholders for uncertain sections
+
+-   How can we leverage existing tools like whirl for our ADRG metadata needs?
+
+    -   **Proposed answer:** Explore borrowing concepts like first/second level dependency extraction from whirl for our package
+
+## 17Sep2025
+
+**Attendees:** Lovemore Gakava, Cervan Girard, Steven Haesendonckx
+
+**Absent:** Joel Laxamana, Sam Parmar, Nicholas Masel, Eric Nantz
+
+**Guest(s):** N/A
+
+**Facilitator:** Lovemore Gakava
+
+#### **Summary**
+
+The meeting focused on repository maintenance and coordination while awaiting feedback from Christine Rossin on the generic ADRG template. Lovemore Gakava and Cervan Girard reviewed the status of pull requests and branches, identifying areas requiring cleanup and consolidation. The team discussed two separate branches containing functions to get package dependencies, agreeing to merge and refactor them for comparison. Joel Laxamana's update indicated he will present the working group's progress at PHUSE US Connect, similar to the CSS presentation. Repository maintenance included closing completed issues, cleaning up merged branches, and addressing workflow questions about the dev branch strategy.
+
+#### **Key Discussion Points**
+
+**ADRG Template Status:**
+
+-   Comments on the ADRG template have been submitted to Christine Rossin
+-   Christine will take comments to her standards group to design a generic template
+-   This remains a blocker for finalizing the example and full implementation
+-   Joel has chased Christine but no response yet
+-   Team agreed this is not a complete blocker - can continue creating functions for different sections
+
+**PHUSE US Connect Presentation:**
+
+-   Joel will present the working group's progress at PHUSE US Connect
+-   Presentation will be similar to the CSS presentation delivered earlier
+-   Joel provided update on his branch status preparation
+
+**Pull Requests and Branch Review:**
+
+-   Reviewed PR #24 (initial proposal) - contains script to get dependencies by scraping code
+-   Identified two separate branches with functions to get package list:
+    -   One branch with get_dependency script
+    -   Another branch (issue #12) with alternative approach using RL
+-   Both branches address same functionality but with different implementations
+-   Need to compare the two solutions and determine best approach or hybrid solution
+
+**Repository Maintenance:**
+
+-   Nine branches identified in total, requiring cleanup
+-   Closed completed issues including "transform the repo as an R package"
+-   Deleted branches that had already been merged
+-   GH-pages branch must be retained for package documentation publishing
+-   Question raised about Steven's branch (10 Adam progress) - no recent commits pushed
+-   Agreed to contact Steven via email or Slack to check on local work
+
+**Dev Branch Incident:**
+
+-   Dev branch was accidentally deleted during cleanup
+-   Successfully restored dev branch using GitHub's branch restoration feature
+-   Reopened pull request from dev to main
+-   Triggered discussion about whether to maintain dev branch or work directly from main
+
+**Workflow Strategy:**
+
+-   Discussion on maintaining dev branch vs. direct commits to main
+-   Dev branch currently three commits behind main
+-   Team to decide on Friday meeting whether to keep dev branch workflow
+-   Need to close pull requests targeting deleted dev branch
+
+**QMD Template Discussion:**
+
+-   Discussed creating a QMD shell/placeholder while waiting for final template from Christine
+-   Acknowledged the shell would need rework once official template is received
+-   Agreed to create proof of concept to demonstrate how functions might work conceptually
+-   Would provide tangible progress even while waiting for template approval
+
+**Communication Channels:**
+
+-   Confirmed working group has Slack channel available
+-   Discussed using GitHub discussions vs. email for contacting team members
+-   Agreed to use multiple channels as needed for different communication types
+
+#### **Action Items:**
+
+-   **Lovemore Gakava** and **Cervan Girard** to merge the two package dependency branches on Friday and refactor/compare solutions
+
+-   **Lovemore Gakava** to create issue to compare candidate functions for getting list of package dependencies, referencing both branches
+
+-   **Lovemore Gakava** to contact Steven (via email or Slack) about status of 10 Adam progress branch
+
+-   **Lovemore Gakava** and **Cervan Girard** to review Steven's PR and assess if it needs work
+
+-   **Team** to decide on Friday whether to maintain dev branch or work directly from main
+
+-   **Lovemore Gakava** to review core variables branch work for Friday session
+
+-   **Team** to consider creating QMD shell/proof of concept while waiting for final template
+
+-   **Lovemore Gakava** to link pull requests to corresponding issues for better tracking
+
+#### **Key Questions:**
+
+-   Should we maintain two separate functions for getting package dependencies or merge into one?
+
+    -   **Agreed approach:** Merge both branches, refactor, and compare results to determine best solution or hybrid approach
+
+-   Should we continue maintaining dev branch or work directly to main?
+
+    -   **Decision pending:** To be discussed and decided at Friday meeting
+
+-   Should we create QMD template now or wait for final template from Christine?
+
+    -   **Agreed approach:** Create proof of concept QMD shell to demonstrate functionality, with understanding it will need rework when official template arrives
+
+## 01Oct2025
+
+**Attendees:** Joel Laxamana, Lovemore Gakava, Eric Nantz, Sam Parmar
+
+**Absent:** Steven H., Nicholas Masel
+
+**Guest(s):** N/A
+
+**Facilitator:** Joel Laxamana
+
+#### **Summary**
+
+The meeting provided updates on ongoing development work for the adrgOS package and coordination with the PHUSE ADRG standards group. Lovemore Gakava and Cervan completed cleanup work on the package list function, creating a pull request that consolidates how package information is retrieved from loaded packages, base packages, and log files. Joel Laxamana confirmed he would review the enhancements offline before merging with his existing work on issue #12.
+
+Repository maintenance was discussed, including branch cleanup and workflow decisions regarding the dev branch strategy. Joel provided an update on Christine Rossin's review of the submitted ADRG example, noting he had just clarified the proposed changes. The team agreed to continue developing functions based on the current proposal while awaiting official approval from the standards working group. Eric Nantz reported progress on Pilot 5 installation testing and committed to drafting R installation instructions by end of October.
+
+#### **Key Discussion Points**
+
+**Package Development Progress:**
+
+-   Lovemore and Cervan reviewed and cleaned up the package list function
+-   Created pull request with main changes to how packages are retrieved (loaded, base, from log file)
+-   Plan to merge with Joel's issue #12 function work
+-   Repository branch cleanup completed to remove unused branches
+
+**R Programs and Functions Listing:**
+
+-   Joel continuing work on listing all R scripts (ADaM programs and tables)
+-   Working to add new column listing functions used within each program
+-   Requirement came from FDA and Christine's ADRG template review
+-   Steven has PR #24 with initial proposal to scrape R file contents
+-   Piotr (Pasza) may have done related work during his time with the group
+
+**GitHub Actions and Installation Instructions:**
+
+-   Eric working on R installation instructions as appendix to ADRG
+-   Plans to document standard text plus dynamic/study-specific parts
+-   Drawing from recent pilots for common installation patterns
+-   Lovemore successfully tested WSL installation instructions with no issues
+-   Target: Draft R installation instructions by end of October
+
+**Pilot 5 Status:**
+
+-   Near completion, resolving Pinnacle 21 issues
+-   Testing installation instructions internally
+-   Target submission: mid-October
+-   Ben Straub and Sam Parmar will present at PHUSE US Connect
+
+**ADRG Template Status:**
+
+-   Christine Rossin reviewing submitted ADRG example for templatization
+-   Joel clarified proposed changes with Christine
+-   Changes are enhancements/additions rather than major modifications
+-   Main focus: R package list and open-source metadata
+-   Group in "amber" status (slow progress) waiting for template approval
+
+**Development Workflow:**
+
+-   Discussion on dev branch vs. direct to main workflow
+-   Decided to maintain dev branch as protection strategy
+-   Practice aligns with industry standard workflows
+-   Team agreed to keep dev branch approach
+
+**QMD Template Strategy:**
+
+-   Lovemore suggested assembling QMD document at the end once functions are ready
+-   Joel advocated for front-loading one function at a time into QMD for early testing
+-   Agreement to add functions piece by piece as they become ready
+-   Helps catch issues earlier rather than big-bang approach
+
+**Timeline and Accountability:**
+
+-   Team acknowledged need for soft deadlines to maintain momentum
+-   Joel committed to adding analysis programs listing with functions column by next meeting
+-   Eric committed to draft R installation instructions by end of October
+-   Sam to review issue tracker for low-hanging fruit tasks
+-   Focus on working drafts rather than perfection initially
+
+**ADRG Completion Guide:**
+
+-   Discussion on starting R-specific completion guidance document
+-   Would be based on current ADRG completion guidance, modified for R
+-   Decision to track this in OSDocuMeta repository rather than adrgOS package
+-   More appropriate as documentation rather than code
+
+**Conference Updates:**
+
+-   Eric completed Posit Conference including R Submissions Summit
+-   Five days total: workshops, summit, main conference, presentations
+-   Sam and Ben presenting Pilot 5 at PHUSE US Connect
+-   Lovemore attended Basel conference, presented Connector package
+-   EMA representatives showed strong interest in ADRG and pilot work
+
+**EMA Collaboration Potential:**
+
+-   R Submissions Working Group has not yet had full EMA-based submission
+-   Need regular EMA reviewer contact similar to Paul/HyeSoo at FDA
+-   Time zone differences present challenges for participation
+-   Lovemore offered to connect team with interested EMA contacts from Utrecht presentation
+
+#### **Action Items:**
+
+-   **Joel Laxamana** to review pull request for package list function cleanup offline and merge with issue #12 work
+
+-   **Joel Laxamana** to push function for listing R programs/scripts with new column for functions used by next meeting (Oct 15)
+
+-   **Joel Laxamana** to follow up with Steven regarding PR #24 on scraping R file contents
+
+-   **Joel Laxamana** to create issue for R completion guidance document in OSDocuMeta repository
+
+-   **Eric Nantz** to draft R installation instructions for ADRG appendix by end of October
+
+-   **Eric Nantz** to disable some GitHub actions until team is ready for automated checks
+
+-   **Sam Parmar** to review issue tracker for tasks to pick up as bandwidth allows
+
+-   **Lovemore Gakava** to review Steven's PR and assess if work can be picked up
+
+-   **Lovemore Gakava** to provide EMA contact information from Utrecht presentation to Eric and Ning for potential collaboration
+
+-   **Team** to continue development on assigned issues with working drafts, focusing on functionality over perfection initially
+
+#### **Key Questions:**
+
+-   Should we maintain dev branch or work directly to main?
+
+    -   **Decision:** Maintain dev branch as protection and align with industry standard practice
+
+-   Should R completion guidance be in adrgOS package or OSDocuMeta repository?
+
+    -   **Decision:** OSDocuMeta repository since it's documentation rather than code
+
+-   Should QMD template be built incrementally or assembled at the end?
+
+    -   **Agreed approach:** Front-load functions one at a time into QMD for early testing and issue identification
+
+## 12Nov2025
+
+**Attendees:** Joel Laxamana, Eric Nantz
+
+**Absent:** Lovemore Gakava, Sam Parmar, Steven H., Nicholas Masel, Cervan Girard
+
+**Guest(s):** N/A
+
+**Facilitator:** Joel Laxamana
+
+#### **Summary**
+
+A brief meeting between Joel Laxamana and Eric Nantz to discuss current status and organizational challenges. Joel provided updates on organizational changes at Genentech affecting his availability for the working group, including potential need to step back from some commitments. Eric reported on Posit Pharma conference activities and shared news about FDA reviewer availability being impacted by government shutdown, putting Pilot 4 and Pilot 5 reviews on hold. Joel discussed plans to collaborate with Ning on AI approaches for ADRG generation and confirmed he had completed function updates awaiting Eric's review. The team continues to wait for updated ADRG template from Christine Rossin's standards group.
+
+#### **Key Discussion Points**
+
+**Organizational Changes and Capacity:**
+
+-   Joel experiencing significant workload increase due to organizational restructuring at Genentech
+-   Redistribution of work following staff departures affecting stats group, data scientists, and statistical programmers
+-   Joel questioning ability to attend PHUSE US Connect due to time constraints
+-   Considering need to step back from some working group commitments
+-   Plans to discuss formally with Lovemore about reduced involvement
+-   Joel balancing project lead responsibilities, PMing, clinical work, and non-project internal work
+
+**FDA Reviewer Status:**
+
+-   FDA reviewers unable to meet during government shutdown
+-   Pilot 4 and Pilot 5 reviews put on hold until shutdown resolved
+-   Expected availability potentially by November 21st (not confirmed)
+-   FDA reviewers unable to work on reviews even offline during shutdown
+-   Next working group meeting planned once reviewers become available
+
+**Ning's AI Initiative:**
+
+-   Ning wants to contribute AI front-end approach to ADRG generation
+-   Joel exploring collaboration to join forces rather than duplicate efforts
+-   Plans to invite Ning to next meeting after offline discussion
+-   May need formal PHUSE working group membership process through Alexandra
+-   Joel sees package approach complementing AI efforts - package functions could feed into AI prompts
+-   Ning's AI work could contribute functions to the package
+
+**Package Development Status:**
+
+-   Joel completed function updates and tagged Eric as reviewer
+-   Eric updated GitHub workflows for the package
+-   Joel behind on updating meeting minutes to website
+-   Lovemore working on a function (unable to provide update due to absence)
+-   Sam declined recent meetings, likely due to being busy
+-   No major package issues identified by Eric
+
+**ADRG Template Status:**
+
+-   Still waiting on standards group for official new ADRG template
+-   No second draft has been shared with working group
+-   Team remains on hold, continuing with current draft
+
+**Conference Activities:**
+
+-   Eric participated in Posit Pharma conference with significant prep work
+-   Admiral Neuro extension launched 4-5 months ago with strong community support
+-   Jian from Lilly and Eduardo leading Admiral Neuro efforts
+
+#### **Action Items:**
+
+-   **Joel Laxamana** to have formal discussion with Lovemore about potential reduction in working group involvement
+
+-   **Joel Laxamana** to discuss PHUSE US Connect attendance with Nick given capacity constraints
+
+-   **Joel Laxamana** to meet with Ning offline to discuss collaboration on AI approach for ADRG
+
+-   **Joel Laxamana** to invite Ning to next working group meeting
+
+-   **Joel Laxamana** to check with Alexandra about formal PHUSE working group membership process for Ning
+
+-   **Joel Laxamana** to update meeting minutes on website when time permits
+
+-   **Eric Nantz** to review Joel's latest pull request for function updates
+
+-   **Eric Nantz** to continue with workflow optimizations and lower-level package improvements
+
+-   **Team** to continue waiting for updated ADRG template from standards group
+
+#### **Key Questions:**
+
+-   Can Joel maintain current level of involvement given organizational changes and increased workload?
+
+    -   **Status:** Under consideration, formal discussion needed with Lovemore
+
+-   When will FDA reviewers be available to resume Pilot 4 and Pilot 5 reviews?
+
+    -   **Best estimate:** Potentially November 21st, but not confirmed - depends on government shutdown resolution
+
+-   Should we pursue separate AI approach or integrate with package development?
+
+    -   **Agreed approach:** Collaborate with Ning to join forces - package functions can feed into AI prompts, creating complementary solutions
+
+-   How can Ning formally join the PHUSE working group?
+
+    -   **Action required:** Check with Alexandra about membership process, though approach may be informal similar to R Submissions Working Group

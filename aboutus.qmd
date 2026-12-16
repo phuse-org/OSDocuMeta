@@ -2,7 +2,7 @@
 title: "About Us"
 ---
 
-## Lovemore Gavaka
+## Lovemore Gakava
 
 add mini-bio here
 
@@ -11,5 +11,9 @@ add mini-bio here
 add mini-bio here
 
 ## Nicholas Masel
+
+add mini-bio here
+
+## Jaime Yan
 
 add mini-bio here

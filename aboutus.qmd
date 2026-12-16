@@ -4,7 +4,7 @@ title: "About Us"
 
 ## Lovemore Gakava
 
-add mini-bio here
+Programmer, statistician, data scientist and R/Shiny developer: four hats, 18+ years in pharma. Maintains clinTrialData, contributes to whirl, and co-leads this group on a mission to retire the question "which version did you run that with?"
 
 ## Joel Laxamana
 

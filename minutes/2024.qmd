@@ -4,7 +4,7 @@ title: "Minutes 2024"
 
 Archived minutes of the 2024 meetings. See [Minutes](../minutes.qmd) for the current page and other years.
 
-## 11Dec2024
+## 11Dec2024 {#dec2024}
 
 **Attendees:** Nicholas Masel, Sam Parmar, Steven Haesendonckx, Cervan Girard, Eric Nantz\
 **Guest(s):**\
@@ -123,7 +123,7 @@ Archived minutes of the 2024 meetings. See [Minutes](../minutes.qmd) for the cur
 
 -   To ensure our approach aligns with industry standards, we'll **invite Sam Hume** to explain the role of CDISC core. This will help us integrate CDISC standards into our solution effectively.
 
-## 27Nov2024
+## 27Nov2024 {#nov2024}
 
 **Attendees:** Lovemore Gakava, Nicholas Masel, Joel Laxamana, Sam Parmar\
 **Guest(s):**Christine Rossin (Guest from PHUSE ADRG WG)\
@@ -229,7 +229,7 @@ Archived minutes of the 2024 meetings. See [Minutes](../minutes.qmd) for the cur
 
 -   Contact Alexandra Pearce regarding the PHUSE WG workspace (optional as current way of working may be fine, per Nick M).
 
-## 13Nov2024
+## 13Nov2024 {#nov2024-1}
 
 \
 **Attendees:** Lovemore Gakava, Nicholas Masel, Joel Laxamana, Eric Nantz, Sam Parmar\
@@ -284,7 +284,7 @@ Archived minutes of the 2024 meetings. See [Minutes](../minutes.qmd) for the cur
 
 -   Templatize open-source instructions for unpacking and re-executing analysis from the eSUB package in eCTD structure.
 
-## 16Oct2024
+## 16Oct2024 {#oct2024}
 
 \
 **Attendees:** Lovemore Gakava, Nicholas Masel, Steven Haesendonckx, Joel Laxamana\
@@ -380,7 +380,7 @@ Archived minutes of the 2024 meetings. See [Minutes](../minutes.qmd) for the cur
 
     -   Schedule next working group meeting in November 2025 and ensure clear objectives and tasks are assigned.
 
-## 18Sep2024
+## 18Sep2024 {#sep2024}
 
 **Attendees:** Lovemore Gakava, Nicholas Masel, Steven Haesendonckx, Joel Laxamana, Hanming Tu\
 **Facilitator:** Joel Laxamana
@@ -407,7 +407,7 @@ Archived minutes of the 2024 meetings. See [Minutes](../minutes.qmd) for the cur
 
 6.  Lovemore to send email for bullet 2.
 
-## 04Sep2024
+## 04Sep2024 {#sep2024-1}
 
 **Attendees:** Lovemore Gakava, Nicholas Masel, Steven Haesendonckx, Joel Laxamana, Hanming Tu\
 **Facilitator:** Joel Laxamana

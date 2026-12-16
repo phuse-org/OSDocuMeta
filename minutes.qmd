@@ -71,7 +71,6 @@ Reviewed Jaime's replication of the Pilot 3 submission in the updated ADRG templ
 Not yet assigned:
 
 -   Update the completion guidelines for Section 7.2 to mention including the output file name alongside the output number, and note that environment reconstruction details can go in a separate appendix
--   Cross-check the QC findings and template in Jaime's Pilot 3 ADRG draft against the latest template version from Christine
 -   Ask Christine for the timeline of the PHUSE ODS leadership review, and whether a completed example will be provided
 -   Ask Christine whether the environment reconstruction instructions belong in the ADRG appendix or in a separate document, and whether the group can manage a supplemental template independently
 -   Consider RTF output in the R package, so that sponsors using the standard Word templates from Pinnacle 21 can insert generated sections without Quarto

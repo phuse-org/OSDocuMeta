@@ -48,7 +48,7 @@ Reviewed Jaime's replication of the Pilot 3 submission in the updated ADRG templ
 -   Lovemore demonstrated a proof-of-concept Shiny application that prefills ADRG sections from a YAML configuration file, for review, editing and rendering to Word, PDF or HTML; it can be checked against Jaime's manual Pilot 3 replication
 -   Rendering Quarto documents into the official PHUSE Word template causes formatting problems
 -   As an alternative, the application could export a ZIP file of RTF tables for writers to insert into sponsor Word documents
--   Sam shared the repository for the LLM-based ADRG generation pipeline that Ning created for Pilot 5; minor variable naming errors introduced by AI are being fixed
+-   Sam shared the repositories for the [LLM-based ADRG generation pipeline](https://github.com/RConsortium/submissions-adrg-generation-pipeline) that Ning created for Pilot 5, and for the [Pilot 5 submission](https://github.com/RConsortium/submissions-pilot5-datasetjson) itself; minor variable naming errors introduced by AI are being fixed
 
 **Deliverables:**
 

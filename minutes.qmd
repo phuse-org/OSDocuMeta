@@ -6,11 +6,11 @@ Minutes of the 2026 meetings are below, most recent first. Minutes of earlier me
 
 The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the fortnightly **PHUSE metadata WG catch-up** and the **PHUSE & FDA (R open-source ADRG feedback and guidance)** meeting.
 
-## 16Dec2026
+## 16Dec2026 {#dec2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
-**Attendees:** Lovemore Gakava, Joel Laxamana, Sam Parmar
+**Attendees:** Lovemore Gakava, Joel Laxamana, Samir Parmar
 
 #### **Summary**
 
@@ -48,7 +48,7 @@ Reviewed Jaime's replication of the Pilot 3 submission in the updated ADRG templ
 -   Lovemore demonstrated a proof-of-concept Shiny application that prefills ADRG sections from a YAML configuration file, for review, editing and rendering to Word, PDF or HTML; it can be checked against Jaime's manual Pilot 3 replication
 -   Rendering Quarto documents into the official PHUSE Word template causes formatting problems
 -   As an alternative, the application could export a ZIP file of RTF tables for writers to insert into sponsor Word documents
--   Sam shared the repositories for the [LLM-based ADRG generation pipeline](https://github.com/RConsortium/submissions-adrg-generation-pipeline) that Ning created for Pilot 5, and for the [Pilot 5 submission](https://github.com/RConsortium/submissions-pilot5-datasetjson) itself; minor variable naming errors introduced by AI are being fixed
+-   Samir shared the repositories for the [LLM-based ADRG generation pipeline](https://github.com/RConsortium/submissions-adrg-generation-pipeline) that Ning created for Pilot 5, and for the [Pilot 5 submission](https://github.com/RConsortium/submissions-pilot5-datasetjson) itself; minor variable naming errors introduced by AI are being fixed
 
 **Deliverables:**
 
@@ -63,10 +63,10 @@ Reviewed Jaime's replication of the Pilot 3 submission in the updated ADRG templ
 
 -   Lovemore Gakava to log an issue for the Word template formatting, so that rendered documents match the headers and styling of the final ADRG Word template
 -   Lovemore Gakava to create an issue to frame and start drafting the white paper
--   Lovemore Gakava to run a synthetic study example with estimands through the ADRG generation application, share the output with Joel and Sam, and present it at the next meeting against the new template
+-   Lovemore Gakava to run a synthetic study example with estimands through the ADRG generation application, share the output with Joel and Samir, and present it at the next meeting against the new template
 -   Lovemore Gakava to add a ZIP export of RTF files to the ADRG generation application
 -   Lovemore Gakava to compile the current deliverables for team review: the completion guideline, the cleaned-up Word sections with accompanying Markdown, and Jaime's example
--   Sam Parmar to compare the new ADRG template and the Pilot 3 output with the previous pilot submissions, once the new output is posted
+-   Samir Parmar to compare the new ADRG template and the Pilot 3 output with the previous pilot submissions, once the new output is posted
 
 Not yet assigned:
 
@@ -76,7 +76,7 @@ Not yet assigned:
 -   Consider RTF output in the R package, so that sponsors using the standard Word templates from Pinnacle 21 can insert generated sections without Quarto
 -   Review what changed once the final ADRG template is released, and align the deliverables with it
 
-## 25Nov2026
+## 25Nov2026 {#nov2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -115,7 +115,7 @@ Reviewed Jaime's updates to the ADRG example (Section 7 and Appendix 1) and the 
 -   Lovemore Gakava to document the environment management options, with their advantages and disadvantages, as a repository issue
 -   All to test the environment reconstruction instructions as written and send feedback to Jaime
 
-## 04Nov2026
+## 04Nov2026 {#nov2026-1}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -155,7 +155,7 @@ Introduced Jaime Yan to the working group and reviewed the template guidance, th
 -   Lovemore Gakava to forward Jaime the R Consortium meeting invitation
 -   Lovemore Gakava to update the working group site, including the minutes
 
-## 14Oct2026
+## 14Oct2026 {#oct2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -198,7 +198,7 @@ Introduced Archana to the project and walked through the proposed ADRG template,
 -   Joel Laxamana to check Archana's access to the project document and repository
 -   Lovemore Gakava to update the meeting minutes
 
-## 16Sep2026
+## 16Sep2026 {#sep2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -240,7 +240,7 @@ Reviewed the outstanding deliverables: the ADRG example and the instructions for
 -   Joel Laxamana to ask Pradnya for the latest template and a clean draft
 -   Lovemore Gakava to provide DVOST leadership with timelines and blocker updates
 
-## 24Jun2026
+## 24Jun2026 {#jun2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -283,7 +283,7 @@ Reviewed the status of the deliverables. The completion guideline has been accep
 -   Joel Laxamana to ask Eric about the Pilot 4 clean-environment testing approach
 -   Lovemore Gakava to email Eric the question on validation documentation, so it can be added to the R Consortium agenda
 
-## 05Jun2026
+## 05Jun2026 {#jun2026-1}
 
 **Meeting:** PHUSE & FDA (R open-source ADRG feedback and guidance)
 
@@ -330,7 +330,7 @@ Reviewed the updates to the ADRG template and the R completion guideline, and di
 -   Pradnya to follow up after discussing the completion guideline with Christine
 -   Hye Soo Cho to schedule a meeting with the R Consortium reviewers and provide an update
 
-## 27May2026
+## 27May2026 {#may2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -371,7 +371,7 @@ Reviewed the updated ADRG template against the example being built on Pilot 3 da
 -   Joel Laxamana to add Kanika as a reviewer on the pull request
 -   Joel Laxamana to add the example ADRG from Pradnya once it is provided
 
-## 15Apr2026
+## 15Apr2026 {#apr2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -412,7 +412,7 @@ Introduced new and returning members and recapped the working group's role: the 
 -   All to review the updated completion guideline before 1 May
 -   Lovemore Gakava to update the meeting minutes and fix broken links on the project site
 
-## 01Apr2026
+## 01Apr2026 {#apr2026-1}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -450,7 +450,7 @@ Reviewed progress on the ADRG template and the R completion guideline, and coord
 -   Lovemore Gakava to share the edited R completion guideline with Joel, then with the wider team including Sam
 -   Lovemore Gakava to ask the FDA whether artifact formats other than Word are acceptable
 
-## 18Mar2026
+## 18Mar2026 {#mar2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -478,7 +478,7 @@ Followed up on the 6 March meeting with the FDA: agreed the column names for Sec
 -   Lovemore Gakava to draft, and Joel Laxamana to review and send, a follow-up email to Pradnya and Christine to confirm the Section 7.3 table format and the appendix decision
 -   Pradnya to provide the updated ADRG template reflecting the agreed changes
 
-## 06Mar2026
+## 06Mar2026 {#mar2026-1}
 
 **Meeting:** PHUSE & FDA (R open-source ADRG feedback and guidance)
 
@@ -525,7 +525,7 @@ Reviewed the ADRG completion guidelines, the proposed R tooling, and the format 
 -   The team to prepare two ADRG example documents, one completing Section 7 and one using an appendix
 -   Monthly meetings to continue, with an ad hoc meeting once the updates are ready
 
-## 04Mar2026
+## 04Mar2026 {#mar2026-2}
 
 **Meeting:** PHUSE metadata WG catch-up
 
@@ -566,7 +566,7 @@ Progressed the ADRG completion guideline and the automated generation of Section
 -   Joel Laxamana to see whether someone can be assigned to the QMD templating work
 -   Lovemore Gakava to email Pradnya about the planned release timing
 
-## 06Feb2026
+## 06Feb2026 {#feb2026}
 
 **Meeting:** PHUSE & FDA (R open-source ADRG feedback and guidance)
 
@@ -606,7 +606,7 @@ Reviewed the updated ADRG template, in particular Section 7.3, which now support
 -   Joel Laxamana to ensure the instructions for recreating the environment for open-source submissions are included in the appendix of the ADRG
 -   Lovemore Gakava to coordinate the team's review of the updated documents before they are sent to Christine
 
-## 21Jan2026
+## 21Jan2026 {#jan2026}
 
 **Meeting:** PHUSE metadata WG catch-up
 

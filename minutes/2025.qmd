@@ -4,7 +4,7 @@ title: "Minutes 2025"
 
 Archived minutes of the 2025 meetings. See [Minutes](../minutes.qmd) for the current page and other years.
 
-## 12Nov2025
+## 12Nov2025 {#nov2025}
 
 **Attendees:** Joel Laxamana, Eric Nantz
 
@@ -105,7 +105,7 @@ A brief meeting between Joel Laxamana and Eric Nantz to discuss current status a
 
     -   **Action required:** Check with Alexandra about membership process, though approach may be informal similar to R Submissions Working Group
 
-## 01Oct2025
+## 01Oct2025 {#oct2025}
 
 **Attendees:** Joel Laxamana, Lovemore Gakava, Eric Nantz, Sam Parmar
 
@@ -241,7 +241,7 @@ Repository maintenance was discussed, including branch cleanup and workflow deci
 
     -   **Agreed approach:** Front-load functions one at a time into QMD for early testing and issue identification
 
-## 17Sep2025
+## 17Sep2025 {#sep2025}
 
 **Attendees:** Lovemore Gakava, Cervan Girard, Steven Haesendonckx
 
@@ -348,7 +348,7 @@ The meeting focused on repository maintenance and coordination while awaiting fe
 
     -   **Agreed approach:** Create proof of concept QMD shell to demonstrate functionality, with understanding it will need rework when official template arrives
 
-## 03Sep2025
+## 03Sep2025 {#sep2025-1}
 
 **Attendees:** Joel Laxamana, Lovemore Gakava
 
@@ -438,7 +438,7 @@ The team discussed the strategic approach moving forward: creating a QMD shell/t
 
     -   **Proposed answer:** Explore borrowing concepts like first/second level dependency extraction from whirl for our package
 
-## 20Aug2025
+## 20Aug2025 {#aug2025}
 
 **Attendees:** Joel Laxamana, Eric Nantz, Nicholas Masel
 
@@ -473,11 +473,11 @@ Eric Nantz reported that Gen AI Day had over 800 attendees, with recordings avai
 
 -   Joel Laxamana will send out new actions to the group and look into switching the meeting platform to Zoom.
 
-## 06Aug2025 
+## 06Aug2025 {#aug2025-1}
 
 No new topics.
 
-## 25Jun2025
+## 25Jun2025 {#jun2025}
 
 **Attendees:** Joel Laxamana, Lovemore Gakava, Eric Nantz **Absent:** Sam Parmar, Piotr Pasza Storożenko, Steven H., Nicholas Masel\
 **Guest(s):** N/A
@@ -513,7 +513,7 @@ The team also examined the extraction of metadata for SAS and R programs, with J
 
     -   **Proposed answer:** The inclusion of ADSL variables is often specific to the trial being conducted.
 
-## 11Jun2025
+## 11Jun2025 {#jun2025-1}
 
 Meeting Cancelled
 
@@ -539,7 +539,7 @@ Thanks.
 
 Joel and Lovemore.
 
-## 28May2025
+## 28May2025 {#may2025}
 
 **Attendees:** Joel Laxamana, Lovemore Gakava, Nicholas Masel, Eric Nantz **Absent:** Sam Parmar, Piotr Pasza Storożenko, Steven H.\
 **Guest(s):** N/A
@@ -567,7 +567,7 @@ Further discussions included the feedback received from the EMA and the absence 
 -   How can the team ensure alignment between different regulatory authorities regarding the ADRG?\
     \*\* Proposed answer: The team can facilitate discussions between regulatory authorities to ensure alignment.
 
-## 14May2025
+## 14May2025 {#may2025-1}
 
 **Attendees:** Joel Laxamana, Sam Parmar, Lovemore Gakava **Absent:** Nicholas Masel, Eric Nantz, Piotr Pasza Storożenko\
 **Guest(s):** N/A
@@ -603,7 +603,7 @@ The group also addressed technical challenges related to QMD file rendering and 
 -   Should the presentation include a live demo or a video recording of the functions?
     -   Proposed answer: A video recording is preferred to avoid technical issues during the presentation.
 
-## 30Apr2025
+## 30Apr2025 {#apr2025}
 
 **Attendees:** Joel Laxamana, Nicholas Masel, Eric Nantz, Sam Parmar, Piotr Pasza Storożenko\
 **Guest(s):** N/A
@@ -634,7 +634,7 @@ L Gakava encouraged the use of RStudio and R Markdown for documentation, while t
 -   How will the team document the functions and packages used in the ADRG?
 -   What are the key takeaways from the previous meeting with the FDA?
 
-## 16Apr2025
+## 16Apr2025 {#apr2025-1}
 
 **Attendees:** Lovemore Gakava, Nicholas Masel, Eric Nantz, Sam Parmar\
 **Guest(s):** N/A
@@ -671,7 +671,7 @@ Further discussions focused on the development of a supplementary guidance docum
 
 -   How will the team ensure that the functions developed will meet the needs of both the ADRG and the R completion package?
 
-## 19Mar2025
+## 19Mar2025 {#mar2025}
 
 **Attendees:** Joel Laxamana, Lovemore Gakava, Nicholas Masel, Eric Nantz\
 **Guest(s):** N/A
@@ -774,7 +774,7 @@ Further discussions focused on the development of a supplementary guidance docum
 
 -   **LG** Setup draft CSS presentation material. Assigned to LG.
 
-## 19Feb2025
+## 19Feb2025 {#feb2025}
 
 **Attendees:** Sam Parmar, Nicholas Masel, Joel Laxamana\
 **Guest(s):** Christine Rossin (Guest from PHUSE ADRG WG)\
@@ -842,7 +842,7 @@ Further discussions focused on the development of a supplementary guidance docum
 
     -   **Action**: setup draft CSS presentation material. Assigned to LG.
 
-## 05Feb2025
+## 05Feb2025 {#feb2025-1}
 
 **Attendees:** Sam Parmar, Cervan Girard, Eric Nantz\
 **Guest(s):** Christine Rossin (Guest from PHUSE ADRG WG)\
@@ -918,7 +918,7 @@ Christine's feedback:
 
 3.  Members to start uploading utility functions used to populate or generate information for ADRG sections.
 
-## 22Jan2025
+## 22Jan2025 {#jan2025}
 
 **Attendees:** Joel Laxamana, Nicholas Masel, Sam Parmar, Cervan Girard, Eric Nantz\
 **Guest(s):**\
@@ -968,7 +968,7 @@ Christine's feedback:
 
 Start working on the specification for writing reproducible code for the ADRG sections.
 
-## 08Jan2025
+## 08Jan2025 {#jan2025-1}
 
 **Attendees:** Nicholas Masel, Sam Parmar, Cervan Girard, Eric Nantz\
 **Guest(s):** Christine Rossin (Guest from PHUSE ADRG WG)\

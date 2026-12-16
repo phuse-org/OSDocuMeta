@@ -4,7 +4,7 @@ title: "Minutes"
 
 Minutes of the 2026 meetings are below, most recent first. Minutes of earlier meetings are [archived by year](#archive) at the bottom of this page.
 
-The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the fortnightly **PHUSE metadata WG catch-up** and the **PHUSE & FDA (R open-source ADRG feedback and guidance)** meeting.
+The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the **PHUSE metadata WG catch-up** and the **PHUSE & FDA (R open-source ADRG feedback and guidance)** meeting.
 
 ## 16Dec2026 {#dec2026}
 

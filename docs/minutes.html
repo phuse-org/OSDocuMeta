@@ -128,7 +128,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#nov2026" id="toc-nov2026" class="nav-link active" data-scroll-target="#nov2026">25Nov2026</a></li>
+  <li><a href="#dec2026" id="toc-dec2026" class="nav-link active" data-scroll-target="#dec2026">16Dec2026</a></li>
+  <li><a href="#nov2026" id="toc-nov2026" class="nav-link" data-scroll-target="#nov2026">25Nov2026</a></li>
   <li><a href="#nov2026-1" id="toc-nov2026-1" class="nav-link" data-scroll-target="#nov2026-1">04Nov2026</a></li>
   <li><a href="#oct2026" id="toc-oct2026" class="nav-link" data-scroll-target="#oct2026">14Oct2026</a></li>
   <li><a href="#sep2026" id="toc-sep2026" class="nav-link" data-scroll-target="#sep2026">16Sep2026</a></li>
@@ -169,17 +170,89 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Minutes of the 2026 meetings are below, most recent first. Minutes of earlier meetings are <a href="#archive">archived by year</a> at the bottom of this page.</p>
-<p>The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the fortnightly <strong>PHUSE metadata WG catch-up</strong> and the <strong>PHUSE &amp; FDA (R open-source ADRG feedback and guidance)</strong> meeting.</p>
+<p>The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the <strong>PHUSE metadata WG catch-up</strong> and the <strong>PHUSE &amp; FDA (R open-source ADRG feedback and guidance)</strong> meeting.</p>
+<section id="dec2026" class="level2">
+<h2 class="anchored" data-anchor-id="dec2026">16Dec2026</h2>
+<p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
+<p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana, Samir Parmar</p>
+<section id="summary" class="level4">
+<h4 class="anchored" data-anchor-id="summary"><strong>Summary</strong></h4>
+<p>Reviewed Jaime’s replication of the Pilot 3 submission in the updated ADRG template, and discussed validation evidence, environment reconstruction, Word rendering and the release timeline for the template. This was the last meeting of 2026.</p>
+</section>
+<section id="key-discussion-points" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points"><strong>Key Discussion Points</strong></h4>
+<p><strong>ADRG example (Pilot 3 replication):</strong></p>
+<ul>
+<li>Section 7 uses generic language for specifying software such as R or SAS; Section 7.1 covers the analysis dataset and analysis output programs, with standard column names</li>
+<li>Section 7.2 includes the exact output file names; it was questioned whether sponsors would strictly need these</li>
+<li>Section 8 (directory structure) is aligned with Pilot 3, although it is not explicitly in the standard guideline</li>
+<li>The appendix classifies the Pilot 3 utilities package as proprietary and adds licence information; the PHUSE group previously used only the open source and proprietary labels</li>
+<li>The Pilot 3 analysis was run on Windows with the RStudio IDE</li>
+</ul>
+<p><strong>Template status:</strong></p>
+<ul>
+<li>The latest template from Christine has not been officially released; it is under PHUSE ODS leadership review, which could extend into 2027</li>
+<li>It contains sections that were not in Pilot 4, such as estimands and core variables</li>
+</ul>
+<p><strong>Validation evidence for sponsor-developed packages:</strong></p>
+<ul>
+<li>Formal validation evidence is generally not required upfront in a submission; it depends on sponsor decisions and on any information requests received afterwards</li>
+<li>Sponsors may run internal unit tests and GxP checks before deploying a package, but this evidence is not typically included in submissions</li>
+<li>The Pilot 3 utilities package has no validation document beyond its test suite</li>
+</ul>
+<p><strong>Environment reconstruction:</strong></p>
+<ul>
+<li>Discussed whether the instructions belong in the ADRG appendix or in a separate supplementary document; Christine has previously indicated that a separate appendix outside the ADRG is acceptable</li>
+<li>Differences between Windows machines and Linux or Posit Workbench sponsor environments need to be considered</li>
+<li>The guidelines will give high-level guidance and examples, leaving the details to each sponsor</li>
+</ul>
+<p><strong>Tooling:</strong></p>
+<ul>
+<li>Lovemore demonstrated a proof-of-concept Shiny application that prefills ADRG sections from a YAML configuration file, for review, editing and rendering to Word, PDF or HTML; it can be checked against Jaime’s manual Pilot 3 replication</li>
+<li>Rendering Quarto documents into the official PHUSE Word template causes formatting problems</li>
+<li>As an alternative, the application could export a ZIP file of RTF tables for writers to insert into sponsor Word documents</li>
+<li>Samir shared the repositories for the <a href="https://github.com/RConsortium/submissions-adrg-generation-pipeline">LLM-based ADRG generation pipeline</a> that Ning created for Pilot 5, and for the <a href="https://github.com/RConsortium/submissions-pilot5-datasetjson">Pilot 5 submission</a> itself; minor variable naming errors introduced by AI are being fixed</li>
+</ul>
+<p><strong>Deliverables:</strong></p>
+<ul>
+<li>The deliverables are the ADRG example, the completion guidelines and, eventually, a white paper</li>
+<li>Drafting of the white paper waits until Christine’s group publishes the released standards; repository issues can be created in the meantime</li>
+</ul>
+<p><strong>Decisions:</strong></p>
+<ul>
+<li>The pull request adding the updated Pilot 3 ADRG template to the main documentation branch was approved</li>
+</ul>
+</section>
+<section id="action-items" class="level4">
+<h4 class="anchored" data-anchor-id="action-items"><strong>Action Items</strong></h4>
+<ul>
+<li>Lovemore Gakava to log an issue for the Word template formatting, so that rendered documents match the headers and styling of the final ADRG Word template</li>
+<li>Lovemore Gakava to create an issue to frame and start drafting the white paper</li>
+<li>Lovemore Gakava to run a synthetic study example with estimands through the ADRG generation application, share the output with Joel and Samir, and present it at the next meeting against the new template</li>
+<li>Lovemore Gakava to add a ZIP export of RTF files to the ADRG generation application</li>
+<li>Lovemore Gakava to compile the current deliverables for team review: the completion guideline, the cleaned-up Word sections with accompanying Markdown, and Jaime’s example</li>
+<li>Samir Parmar to compare the new ADRG template and the Pilot 3 output with the previous pilot submissions, once the new output is posted</li>
+</ul>
+<p>Not yet assigned:</p>
+<ul>
+<li>Update the completion guidelines for Section 7.2 to mention including the output file name alongside the output number, and note that environment reconstruction details can go in a separate appendix</li>
+<li>Ask Christine for the timeline of the PHUSE ODS leadership review, and whether a completed example will be provided</li>
+<li>Ask Christine whether the environment reconstruction instructions belong in the ADRG appendix or in a separate document, and whether the group can manage a supplemental template independently</li>
+<li>Consider RTF output in the R package, so that sponsors using the standard Word templates from Pinnacle 21 can insert generated sections without Quarto</li>
+<li>Review what changed once the final ADRG template is released, and align the deliverables with it</li>
+</ul>
+</section>
+</section>
 <section id="nov2026" class="level2">
 <h2 class="anchored" data-anchor-id="nov2026">25Nov2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana, Jaime Yan</p>
-<section id="summary" class="level4">
-<h4 class="anchored" data-anchor-id="summary"><strong>Summary</strong></h4>
+<section id="summary-1" class="level4">
+<h4 class="anchored" data-anchor-id="summary-1"><strong>Summary</strong></h4>
 <p>Reviewed Jaime’s updates to the ADRG example (Section 7 and Appendix 1) and the environment reconstruction instructions, and agreed several conventions for completing the tables.</p>
 </section>
-<section id="key-discussion-points" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-1" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-1"><strong>Key Discussion Points</strong></h4>
 <p><strong>ADRG example:</strong></p>
 <ul>
 <li>Jaime updated Section 7 and Appendix 1 in the QMD file and asked for review of the ADRG example repository</li>
@@ -200,8 +273,8 @@ ul.task-list li input[type="checkbox"] {
 <li>renv remains the common choice for environment management; other tools may be explored later</li>
 </ul>
 </section>
-<section id="action-items" class="level4">
-<h4 class="anchored" data-anchor-id="action-items"><strong>Action Items</strong></h4>
+<section id="action-items-1" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-1"><strong>Action Items</strong></h4>
 <ul>
 <li>Joel Laxamana to review the ADRG example updates before the end of the year</li>
 <li>Jaime Yan to remove the file names from Section 7.2, update the proprietary/open-source labels, and check how the programs handle input datasets such as ADSL</li>
@@ -215,12 +288,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="nov2026-1">04Nov2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Jaime Yan</p>
-<section id="summary-1" class="level4">
-<h4 class="anchored" data-anchor-id="summary-1"><strong>Summary</strong></h4>
+<section id="summary-2" class="level4">
+<h4 class="anchored" data-anchor-id="summary-2"><strong>Summary</strong></h4>
 <p>Introduced Jaime Yan to the working group and reviewed the template guidance, the outstanding deliverables and the repository workflow. Jaime agreed to prepare the complete R submission example.</p>
 </section>
-<section id="key-discussion-points-1" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-1"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-2" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-2"><strong>Key Discussion Points</strong></h4>
 <p><strong>Template and completion guidance:</strong></p>
 <ul>
 <li>The template keeps the same column names across programming languages; the content reflects the software used</li>
@@ -243,8 +316,8 @@ ul.task-list li input[type="checkbox"] {
 <li>A paper is possible once the contributing materials are publicly available</li>
 </ul>
 </section>
-<section id="action-items-1" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-1"><strong>Action Items</strong></h4>
+<section id="action-items-2" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-2"><strong>Action Items</strong></h4>
 <ul>
 <li>Jaime Yan to prepare a complete R submission example focused on Section 7 and the appendix</li>
 <li>Lovemore Gakava to send Jaime the template, the completion guidance, the SAS completion guidance, the older ADRG templates and the details of the existing branch</li>
@@ -257,12 +330,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="oct2026">14Oct2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana, Archana Gundamraju</p>
-<section id="summary-2" class="level4">
-<h4 class="anchored" data-anchor-id="summary-2"><strong>Summary</strong></h4>
+<section id="summary-3" class="level4">
+<h4 class="anchored" data-anchor-id="summary-3"><strong>Summary</strong></h4>
 <p>Introduced Archana to the project and walked through the proposed ADRG template, the Pilot 3 example and the outstanding deliverables.</p>
 </section>
-<section id="key-discussion-points-2" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-2"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-3" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-3"><strong>Key Discussion Points</strong></h4>
 <p><strong>Background:</strong></p>
 <ul>
 <li>The project updates the ADRG guidance so that reviewers can review R-based submissions, building on the R Consortium FDA submission pilots</li>
@@ -288,8 +361,8 @@ ul.task-list li input[type="checkbox"] {
 <li>The Wednesday meeting moves two hours earlier</li>
 </ul>
 </section>
-<section id="action-items-2" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-2"><strong>Action Items</strong></h4>
+<section id="action-items-3" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-3"><strong>Action Items</strong></h4>
 <ul>
 <li>Lovemore Gakava to send Archana the template, the completion guide and details of the outstanding deliverables</li>
 <li>Archana to clone and render the QMD from GitHub, then update it to align the Pilot 3 example with the proposed template</li>
@@ -302,12 +375,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="sep2026">16Sep2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana</p>
-<section id="summary-3" class="level4">
-<h4 class="anchored" data-anchor-id="summary-3"><strong>Summary</strong></h4>
+<section id="summary-4" class="level4">
+<h4 class="anchored" data-anchor-id="summary-4"><strong>Summary</strong></h4>
 <p>Reviewed the outstanding deliverables: the ADRG example and the instructions for recreating the R environment. Confirmed the June template as the version to work from.</p>
 </section>
-<section id="key-discussion-points-3" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-3"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-4" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-4"><strong>Key Discussion Points</strong></h4>
 <p><strong>Deliverables:</strong></p>
 <ul>
 <li>The two unfinished items are the ADRG example and the recreation of the R environment</li>
@@ -332,8 +405,8 @@ ul.task-list li input[type="checkbox"] {
 <li>A white paper remains a deliverable; its framing depends on how the material is integrated</li>
 </ul>
 </section>
-<section id="action-items-3" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-3"><strong>Action Items</strong></h4>
+<section id="action-items-4" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-4"><strong>Action Items</strong></h4>
 <ul>
 <li>Lovemore Gakava to follow up with Kanika and to forward the meeting invitation to Archana</li>
 <li>Archana to clone the repository, check that the ADRG example renders, and continue updating it</li>
@@ -346,12 +419,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="jun2026">24Jun2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana</p>
-<section id="summary-4" class="level4">
-<h4 class="anchored" data-anchor-id="summary-4"><strong>Summary</strong></h4>
+<section id="summary-5" class="level4">
+<h4 class="anchored" data-anchor-id="summary-5"><strong>Summary</strong></h4>
 <p>Reviewed the status of the deliverables. The completion guideline has been accepted and is likely to be incorporated into the community completion guideline; the ADRG example is in progress; reproducibility and environment recreation remain the main open issues.</p>
 </section>
-<section id="key-discussion-points-4" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-4"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-5" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-5"><strong>Key Discussion Points</strong></h4>
 <p><strong>Status:</strong></p>
 <ul>
 <li>ADRG example: the appendix table is in place; other sections still need updating, and the template is still being finalised by the ADRG working group</li>
@@ -378,8 +451,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Coordinate with Ning’s AI work once the template and example are finished</li>
 </ul>
 </section>
-<section id="action-items-4" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-4"><strong>Action Items</strong></h4>
+<section id="action-items-5" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-5"><strong>Action Items</strong></h4>
 <ul>
 <li>Lovemore Gakava to raise the reproducibility and environment recreation concern with the R Consortium</li>
 <li>Joel Laxamana to ask Eric about the Pilot 4 clean-environment testing approach</li>
@@ -391,12 +464,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="jun2026-1">05Jun2026</h2>
 <p><strong>Meeting:</strong> PHUSE &amp; FDA (R open-source ADRG feedback and guidance)</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana, Pradnya Bharambe, Hye Soo Cho, Youn Kyeong Chang, Paul Schuette</p>
-<section id="summary-5" class="level4">
-<h4 class="anchored" data-anchor-id="summary-5"><strong>Summary</strong></h4>
+<section id="summary-6" class="level4">
+<h4 class="anchored" data-anchor-id="summary-6"><strong>Summary</strong></h4>
 <p>Reviewed the updates to the ADRG template and the R completion guideline, and discussed validation expectations for proprietary R packages compared with public packages.</p>
 </section>
-<section id="key-discussion-points-5" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-5"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-6" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-6"><strong>Key Discussion Points</strong></h4>
 <p><strong>Template and examples:</strong></p>
 <ul>
 <li>Section 7 has been restructured, with some sub-sections moved to a new appendix</li>
@@ -424,8 +497,8 @@ ul.task-list li input[type="checkbox"] {
 <li>An R package to automate ADRG population is a bonus and outside the core remit, which is the ADRG example, the R completion guide and alignment with the updated template</li>
 </ul>
 </section>
-<section id="action-items-5" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-5"><strong>Action Items</strong></h4>
+<section id="action-items-6" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-6"><strong>Action Items</strong></h4>
 <ul>
 <li>Lovemore Gakava to resend the R completion guideline to attendees who have not yet reviewed it</li>
 <li>Lovemore Gakava and Joel Laxamana to raise the proprietary-package guidance and validation approaches with the R Consortium, proposing a subgroup to develop and test the guidance</li>
@@ -440,12 +513,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="may2026">27May2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana</p>
-<section id="summary-6" class="level4">
-<h4 class="anchored" data-anchor-id="summary-6"><strong>Summary</strong></h4>
+<section id="summary-7" class="level4">
+<h4 class="anchored" data-anchor-id="summary-7"><strong>Summary</strong></h4>
 <p>Reviewed the updated ADRG template against the example being built on Pilot 3 data, and agreed to keep the scope to Section 7 and the appendix.</p>
 </section>
-<section id="key-discussion-points-6" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-6"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-7" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-7"><strong>Key Discussion Points</strong></h4>
 <p><strong>Template status:</strong></p>
 <ul>
 <li>No reply yet from Pradnya or the FDA contacts on whether the supplied template is final; a catch-up at the 5 June meeting was proposed</li>
@@ -468,8 +541,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Section numbering and the table of contents around Section 5 are inconsistent between Word and LibreOffice; to be investigated</li>
 </ul>
 </section>
-<section id="action-items-6" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-6"><strong>Action Items</strong></h4>
+<section id="action-items-7" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-7"><strong>Action Items</strong></h4>
 <ul>
 <li>Joel Laxamana to continue updating the ADRG example on the new branch</li>
 <li>Lovemore Gakava to create the estimands section for the Pilot 3 data</li>
@@ -483,12 +556,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="apr2026">15Apr2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana, Sam Parmar, Kanika Malhan (new member)</p>
-<section id="summary-7" class="level4">
-<h4 class="anchored" data-anchor-id="summary-7"><strong>Summary</strong></h4>
+<section id="summary-8" class="level4">
+<h4 class="anchored" data-anchor-id="summary-8"><strong>Summary</strong></h4>
 <p>Introduced new and returning members and recapped the working group’s role: the PHUSE metadata working group authors the open-source guidance for Section 7, and the ADRG working group publishes the final, tool-agnostic template.</p>
 </section>
-<section id="key-discussion-points-7" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-7"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-8" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-8"><strong>Key Discussion Points</strong></h4>
 <p><strong>Background and roles:</strong></p>
 <ul>
 <li>The initiative grew out of the R Consortium submission pilots, which exposed inconsistencies and motivated a shared industry standard</li>
@@ -512,8 +585,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Finalise the updated completion guideline, with comments consolidated before the 1 May meeting with the ADRG working group</li>
 </ul>
 </section>
-<section id="action-items-7" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-7"><strong>Action Items</strong></h4>
+<section id="action-items-8" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-8"><strong>Action Items</strong></h4>
 <ul>
 <li>Lovemore Gakava to email the template, the completion guideline, meeting links and a summary to the group, including Kanika</li>
 <li>Kanika and Sam Parmar to review the draft R completion guideline and send comments</li>
@@ -526,12 +599,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="apr2026-1">01Apr2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Sam Parmar</p>
-<section id="summary-8" class="level4">
-<h4 class="anchored" data-anchor-id="summary-8"><strong>Summary</strong></h4>
+<section id="summary-9" class="level4">
+<h4 class="anchored" data-anchor-id="summary-9"><strong>Summary</strong></h4>
 <p>Reviewed progress on the ADRG template and the R completion guideline, and coordination with the FDA through the R Consortium Submissions Working Group.</p>
 </section>
-<section id="key-discussion-points-8" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-8"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-9" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-9"><strong>Key Discussion Points</strong></h4>
 <p><strong>Pilot 5:</strong></p>
 <ul>
 <li>The pilot team is wrapping up Pilot 5 and will meet the FDA at the Submissions Working Group meeting on Friday for feedback or next steps</li>
@@ -553,8 +626,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Open question whether regulators accept formats other than Word, such as HTML; earlier pilot submissions were accepted as HTML and PDF</li>
 </ul>
 </section>
-<section id="action-items-8" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-8"><strong>Action Items</strong></h4>
+<section id="action-items-9" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-9"><strong>Action Items</strong></h4>
 <ul>
 <li>Sam Parmar to present Pilot 5 to the FDA at the Submissions Working Group meeting</li>
 <li>Lovemore Gakava to share the edited R completion guideline with Joel, then with the wider team including Sam</li>
@@ -566,12 +639,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="mar2026">18Mar2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana</p>
-<section id="summary-9" class="level4">
-<h4 class="anchored" data-anchor-id="summary-9"><strong>Summary</strong></h4>
+<section id="summary-10" class="level4">
+<h4 class="anchored" data-anchor-id="summary-10"><strong>Summary</strong></h4>
 <p>Followed up on the 6 March meeting with the FDA: agreed the column names for Section 7.3 and the changes needed in the completion guide and the example ADRG.</p>
 </section>
-<section id="key-discussion-points-9" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-9"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-10" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-10"><strong>Key Discussion Points</strong></h4>
 <ul>
 <li>Harmonise column names so that R and SAS use the same terminology: macro/function/package name, package version, description and dependencies</li>
 <li>One language-agnostic table combining SAS and open-source entries, with a proprietary/open-source flag</li>
@@ -582,8 +655,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Open question: whether Section 7.3 should move to the appendix, and what guardrails would then be needed</li>
 </ul>
 </section>
-<section id="action-items-9" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-9"><strong>Action Items</strong></h4>
+<section id="action-items-10" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-10"><strong>Action Items</strong></h4>
 <ul>
 <li>Lovemore Gakava to ask Pradnya for the live-edited copy of the template from the 6 March meeting</li>
 <li>Lovemore Gakava to update the column names in the completion guide</li>
@@ -597,12 +670,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="mar2026-1">06Mar2026</h2>
 <p><strong>Meeting:</strong> PHUSE &amp; FDA (R open-source ADRG feedback and guidance)</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana, Christine Rossin, Pradnya Bharambe, Hye Soo Cho, Youn Kyeong Chang, Paul Schuette</p>
-<section id="summary-10" class="level4">
-<h4 class="anchored" data-anchor-id="summary-10"><strong>Summary</strong></h4>
+<section id="summary-11" class="level4">
+<h4 class="anchored" data-anchor-id="summary-11"><strong>Summary</strong></h4>
 <p>Reviewed the ADRG completion guidelines, the proposed R tooling, and the format of Section 7. Agreed to replace the separate SAS and R tables with a single language-agnostic table for macros, functions and packages, and to provide a full R example alongside the completion guidelines.</p>
 </section>
-<section id="key-discussion-points-10" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-10"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-11" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-11"><strong>Key Discussion Points</strong></h4>
 <p><strong>R tooling:</strong></p>
 <ul>
 <li>Clarified that the tooling is an R package to help populate ADRG sections semi-automatically from submission metadata; it is not a Shiny application for submissions</li>
@@ -629,8 +702,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Plan to provide two example ADRGs: one with Section 7 completed, one using an appendix</li>
 </ul>
 </section>
-<section id="action-items-10" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-10"><strong>Action Items</strong></h4>
+<section id="action-items-11" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-11"><strong>Action Items</strong></h4>
 <ul>
 <li>Joel Laxamana to create a full R example and send it, with the completion guidelines, as one package for review</li>
 <li>Lovemore Gakava to locate and share the stable draft that incorporated earlier feedback</li>
@@ -646,12 +719,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="mar2026-2">04Mar2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana</p>
-<section id="summary-11" class="level4">
-<h4 class="anchored" data-anchor-id="summary-11"><strong>Summary</strong></h4>
+<section id="summary-12" class="level4">
+<h4 class="anchored" data-anchor-id="summary-12"><strong>Summary</strong></h4>
 <p>Progressed the ADRG completion guideline and the automated generation of Section 7 using Quarto, YAML metadata and AI-assisted code. The appendix on recreating the environment is the main outstanding deliverable.</p>
 </section>
-<section id="key-discussion-points-11" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-11"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-12" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-12"><strong>Key Discussion Points</strong></h4>
 <p><strong>Completion guideline and appendix:</strong></p>
 <ul>
 <li>The draft completion guideline has been sent to Christine; no response yet</li>
@@ -673,8 +746,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Aim to show progress by June</li>
 </ul>
 </section>
-<section id="action-items-11" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-11"><strong>Action Items</strong></h4>
+<section id="action-items-12" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-12"><strong>Action Items</strong></h4>
 <ul>
 <li>Lovemore Gakava to ask Eric for help completing the appendix</li>
 <li>Joel Laxamana to use the Pilot 3 setup as the implementation example and regenerate it with the package functions</li>
@@ -689,12 +762,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="feb2026">06Feb2026</h2>
 <p><strong>Meeting:</strong> PHUSE &amp; FDA (R open-source ADRG feedback and guidance)</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana, Eric Nantz, Sam Parmar, Christine Rossin, Pradnya Bharambe, Hye Soo Cho, Youn Kyeong Chang</p>
-<section id="summary-12" class="level4">
-<h4 class="anchored" data-anchor-id="summary-12"><strong>Summary</strong></h4>
+<section id="summary-13" class="level4">
+<h4 class="anchored" data-anchor-id="summary-13"><strong>Summary</strong></h4>
 <p>Reviewed the updated ADRG template, in particular Section 7.3, which now supports both open-source and proprietary packages, and how the completion guidelines should align with it. Agreed that instructions for recreating the R environment go in an appendix of the ADRG, and set a goal to have the documents ready for leadership review by the end of the month.</p>
 </section>
-<section id="key-discussion-points-12" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-12"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-13" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-13"><strong>Key Discussion Points</strong></h4>
 <p><strong>Template and completion guidelines:</strong></p>
 <ul>
 <li>The completion guidelines need to align with the updated template</li>
@@ -718,8 +791,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Consensus to include instructions for recreating the R environment in an appendix of the ADRG, and not in a separate document</li>
 </ul>
 </section>
-<section id="action-items-12" class="level4">
-<h4 class="anchored" data-anchor-id="action-items-12"><strong>Action Items</strong></h4>
+<section id="action-items-13" class="level4">
+<h4 class="anchored" data-anchor-id="action-items-13"><strong>Action Items</strong></h4>
 <ul>
 <li>Joel Laxamana to compile the completion guidelines for Section 7 and send them to Christine and Pradnya, for inclusion in the completion guidelines or as a standalone document</li>
 <li>Joel Laxamana to ensure the instructions for recreating the environment for open-source submissions are included in the appendix of the ADRG</li>
@@ -731,12 +804,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="jan2026">21Jan2026</h2>
 <p><strong>Meeting:</strong> PHUSE metadata WG catch-up</p>
 <p><strong>Attendees:</strong> Lovemore Gakava, Joel Laxamana</p>
-<section id="summary-13" class="level4">
-<h4 class="anchored" data-anchor-id="summary-13"><strong>Summary</strong></h4>
+<section id="summary-14" class="level4">
+<h4 class="anchored" data-anchor-id="summary-14"><strong>Summary</strong></h4>
 <p>First meeting of the year. Reviewed Section 7 of the ADRG template and the draft completion guideline ahead of the February meeting with the FDA. Only brief notes were captured for this meeting.</p>
 </section>
-<section id="key-discussion-points-13" class="level4">
-<h4 class="anchored" data-anchor-id="key-discussion-points-13"><strong>Key Discussion Points</strong></h4>
+<section id="key-discussion-points-14" class="level4">
+<h4 class="anchored" data-anchor-id="key-discussion-points-14"><strong>Key Discussion Points</strong></h4>
 <ul>
 <li>Reviewed the Section 7 content: software configurations, program submissions, and how routines, macros and functions are described in the guidelines</li>
 <li>Discussed how dependencies and R analysis packages should be documented against FDA requirements</li>

@@ -17,7 +17,7 @@ This folder contains proposal documents related to the ADRG (Analysis Data Revie
 - Supersedes the earlier `Open-Source (i.e. R) ADRG submission CG.docx` drafts, now in `archive/`
 - To be presented to the ADRG PHUSE Working Group
 
-**adrg-template-with-ldcp-v2.0_public_review_updated_9Jan2026 (1).docx**
+**adrg-template-with-ldcp-v2.0_public_review_updated_9Jan2026.docx**
 
 - The ADRG template with LDCP v2.0 (public review version) that the Completion Guideline accompanies
 - Later revision of the 9 January 2026 template; the previous copy is in `archive/`

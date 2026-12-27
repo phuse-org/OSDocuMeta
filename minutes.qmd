@@ -4,7 +4,77 @@ title: "Minutes"
 
 Minutes of the 2026 meetings are below, most recent first. Minutes of earlier meetings are [archived by year](#archive) at the bottom of this page.
 
-The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the fortnightly **PHUSE metadata WG catch-up** and the **PHUSE & FDA (R open-source ADRG feedback and guidance)** meeting.
+The 2026 minutes are compiled from AI-assisted meeting notes and cover two meeting series: the **PHUSE metadata WG catch-up** and the **PHUSE & FDA (R open-source ADRG feedback and guidance)** meeting.
+
+## 16Dec2026 {#dec2026}
+
+**Meeting:** PHUSE metadata WG catch-up
+
+**Attendees:** Lovemore Gakava, Joel Laxamana, Samir Parmar
+
+#### **Summary**
+
+Reviewed Jaime's replication of the Pilot 3 submission in the updated ADRG template, and discussed validation evidence, environment reconstruction, Word rendering and the release timeline for the template. This was the last meeting of 2026.
+
+#### **Key Discussion Points**
+
+**ADRG example (Pilot 3 replication):**
+
+-   Section 7 uses generic language for specifying software such as R or SAS; Section 7.1 covers the analysis dataset and analysis output programs, with standard column names
+-   Section 7.2 includes the exact output file names; it was questioned whether sponsors would strictly need these
+-   Section 8 (directory structure) is aligned with Pilot 3, although it is not explicitly in the standard guideline
+-   The appendix classifies the Pilot 3 utilities package as proprietary and adds licence information; the PHUSE group previously used only the open source and proprietary labels
+-   The Pilot 3 analysis was run on Windows with the RStudio IDE
+
+**Template status:**
+
+-   The latest template from Christine has not been officially released; it is under PHUSE ODS leadership review, which could extend into 2027
+-   It contains sections that were not in Pilot 4, such as estimands and core variables
+
+**Validation evidence for sponsor-developed packages:**
+
+-   Formal validation evidence is generally not required upfront in a submission; it depends on sponsor decisions and on any information requests received afterwards
+-   Sponsors may run internal unit tests and GxP checks before deploying a package, but this evidence is not typically included in submissions
+-   The Pilot 3 utilities package has no validation document beyond its test suite
+
+**Environment reconstruction:**
+
+-   Discussed whether the instructions belong in the ADRG appendix or in a separate supplementary document; Christine has previously indicated that a separate appendix outside the ADRG is acceptable
+-   Differences between Windows machines and Linux or Posit Workbench sponsor environments need to be considered
+-   The guidelines will give high-level guidance and examples, leaving the details to each sponsor
+
+**Tooling:**
+
+-   Lovemore demonstrated a proof-of-concept Shiny application that prefills ADRG sections from a YAML configuration file, for review, editing and rendering to Word, PDF or HTML; it can be checked against Jaime's manual Pilot 3 replication
+-   Rendering Quarto documents into the official PHUSE Word template causes formatting problems
+-   As an alternative, the application could export a ZIP file of RTF tables for writers to insert into sponsor Word documents
+-   Samir shared the repositories for the [LLM-based ADRG generation pipeline](https://github.com/RConsortium/submissions-adrg-generation-pipeline) that Ning created for Pilot 5, and for the [Pilot 5 submission](https://github.com/RConsortium/submissions-pilot5-datasetjson) itself; minor variable naming errors introduced by AI are being fixed
+
+**Deliverables:**
+
+-   The deliverables are the ADRG example, the completion guidelines and, eventually, a white paper
+-   Drafting of the white paper waits until Christine's group publishes the released standards; repository issues can be created in the meantime
+
+**Decisions:**
+
+-   The pull request adding the updated Pilot 3 ADRG template to the main documentation branch was approved
+
+#### **Action Items**
+
+-   Lovemore Gakava to log an issue for the Word template formatting, so that rendered documents match the headers and styling of the final ADRG Word template
+-   Lovemore Gakava to create an issue to frame and start drafting the white paper
+-   Lovemore Gakava to run a synthetic study example with estimands through the ADRG generation application, share the output with Joel and Samir, and present it at the next meeting against the new template
+-   Lovemore Gakava to add a ZIP export of RTF files to the ADRG generation application
+-   Lovemore Gakava to compile the current deliverables for team review: the completion guideline, the cleaned-up Word sections with accompanying Markdown, and Jaime's example
+-   Samir Parmar to compare the new ADRG template and the Pilot 3 output with the previous pilot submissions, once the new output is posted
+
+Not yet assigned:
+
+-   Update the completion guidelines for Section 7.2 to mention including the output file name alongside the output number, and note that environment reconstruction details can go in a separate appendix
+-   Ask Christine for the timeline of the PHUSE ODS leadership review, and whether a completed example will be provided
+-   Ask Christine whether the environment reconstruction instructions belong in the ADRG appendix or in a separate document, and whether the group can manage a supplemental template independently
+-   Consider RTF output in the R package, so that sponsors using the standard Word templates from Pinnacle 21 can insert generated sections without Quarto
+-   Review what changed once the final ADRG template is released, and align the deliverables with it
 
 ## 25Nov2026 {#nov2026}
 
